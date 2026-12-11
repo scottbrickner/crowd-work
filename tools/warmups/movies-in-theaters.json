@@ -1,0 +1,385 @@
+{
+ "id": "movies-in-theaters",
+ "title": "Movies — Hits & Flops",
+ "kick": "🎬 Crowd Work · At the Movies",
+ "datePill": "Thanksgiving · Nov 26–30",
+ "foot": "Domestic box office · TheWrap, Deseret News, CNBC, /Film · Dec 2026",
+ "theme": {
+  "bg": "#2b0f2e",
+  "grad": "linear-gradient(160deg,#1a1027,#2b0f2e 55%,#3d0d1f)",
+  "glow": "rgba(255,204,77,.22)",
+  "acc": "#ffcc4d",
+  "ink": "#2b0f2e",
+  "top1": "rgba(255,204,77,.16)",
+  "bad": "rgba(255,80,80,.16)"
+ },
+ "meta": {
+  "cat": "popculture",
+  "mins": 10,
+  "needsPhones": false,
+  "refreshed": "2026-12-02",
+  "evergreen": false,
+  "howTo": "Press P for the QR. Polls: read it, about 20 s, Space to reveal. Emoji rounds: let them shout before you reveal. Skip to the Hits list if time is short.",
+  "blurb": "Thanksgiving box office: polls, emoji decode, hits and flops."
+ },
+ "slides": [
+  {
+   "t": "title",
+   "e": "🍿",
+   "h": "At the Movies",
+   "s": "Thanksgiving weekend box office · hands up, popcorn down",
+   "sec": "Start",
+   "m": "Intro",
+   "k": "0"
+  },
+  {
+   "t": "poll",
+   "e": "🎟️",
+   "q": "When did you last go to the movies?",
+   "o": [
+    [
+     "🦃",
+     "Over Thanksgiving"
+    ],
+    [
+     "🍂",
+     "This fall"
+    ],
+    [
+     "📅",
+     "Sometime this year"
+    ],
+    [
+     "🦠",
+     "Before the pandemic"
+    ],
+    [
+     "🛋️",
+     "Does my couch count?"
+    ]
+   ],
+   "z": "Couch people: your popcorn is cheaper and your seat reclines. We see the appeal.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "1"
+  },
+  {
+   "t": "poll",
+   "e": "😴",
+   "q": "Have you ever fallen asleep in a movie you paid for?",
+   "o": [
+    [
+     "😇",
+     "Never"
+    ],
+    [
+     "☝️",
+     "Once"
+    ],
+    [
+     "💤",
+     "It’s my favorite nap spot"
+    ],
+    [
+     "🦉",
+     "Night shift — every single time"
+    ]
+   ],
+   "z": "That’s not sleeping. That’s a $22 nap with a soundtrack.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "2"
+  },
+  {
+   "t": "poll",
+   "e": "🍿",
+   "q": "What’s your popcorn strategy?",
+   "o": [
+    [
+     "🥡",
+     "Small, like a responsible adult"
+    ],
+    [
+     "🪣",
+     "Large, gone before the trailers end"
+    ],
+    [
+     "🎒",
+     "Smuggled snacks in my bag"
+    ],
+    [
+     "🚫",
+     "No snacks. I’m here for the art."
+    ]
+   ],
+   "z": "Smugglers: we’re not telling. Theaters, if you’re listening — we didn’t see anything.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "3"
+  },
+  {
+   "t": "poll",
+   "e": "🚪",
+   "q": "Have you ever walked out of a movie?",
+   "o": [
+    [
+     "🧱",
+     "Never — I finish what I start"
+    ],
+    [
+     "☝️",
+     "Once"
+    ],
+    [
+     "🏃",
+     "Multiple times"
+    ],
+    [
+     "💔",
+     "Yes… it was a date"
+    ]
+   ],
+   "z": "Date walk-outs: was it the movie or the date?",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "4"
+  },
+  {
+   "t": "trivia",
+   "e": "🏆",
+   "q": "Guess: What was #1 at the box office over Thanksgiving?",
+   "o": [
+    [
+     "A",
+     "Hexed (Disney animation)"
+    ],
+    [
+     "B",
+     "Focker-in-Law"
+    ],
+    [
+     "C",
+     "The Hunger Games: Sunrise on the Reaping"
+    ],
+    [
+     "D",
+     "The Cat in the Hat"
+    ]
+   ],
+   "a": 2,
+   "r": "Hunger Games: Sunrise on the Reaping — $83.5M over 5 days, its 2nd weekend on top.",
+   "sec": "Guess",
+   "k": "5"
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "q": "🚢🧊💔🎻",
+   "o": [
+    [
+     "A",
+     "Titanic"
+    ],
+    [
+     "B",
+     "Jaws"
+    ],
+    [
+     "C",
+     "Life of Pi"
+    ],
+    [
+     "D",
+     "The Poseidon Adventure"
+    ]
+   ],
+   "a": 0,
+   "r": "Titanic. There was room on the door. We will not be taking questions.",
+   "sec": "Emoji Decode",
+   "l": "🔤 Emoji Decode",
+   "big": true,
+   "k": "6"
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "q": "🩺👨😬👴🐈",
+   "o": [
+    [
+     "A",
+     "Patch Adams"
+    ],
+    [
+     "B",
+     "Meet the Parents"
+    ],
+    [
+     "C",
+     "Doctor Dolittle"
+    ],
+    [
+     "D",
+     "The Intern"
+    ]
+   ],
+   "a": 1,
+   "r": "Meet the Parents — Greg Focker, nurse icon. The sequel, Focker-in-Law, is in theaters now.",
+   "sec": "Emoji Decode",
+   "l": "🔤 Emoji Decode",
+   "big": true,
+   "k": "7"
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "q": "🐱🎩🌧️🏠",
+   "o": [
+    [
+     "A",
+     "Puss in Boots"
+    ],
+    [
+     "B",
+     "The Cat in the Hat"
+    ],
+    [
+     "C",
+     "Garfield"
+    ],
+    [
+     "D",
+     "Paddington"
+    ]
+   ],
+   "a": 1,
+   "r": "The Cat in the Hat — this year’s $90M version. Rainy-day chaos, as promised.",
+   "sec": "Emoji Decode",
+   "l": "🔤 Emoji Decode",
+   "big": true,
+   "k": "8"
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "q": "🏹🔥👧🍞",
+   "o": [
+    [
+     "A",
+     "Brave"
+    ],
+    [
+     "B",
+     "The Hunger Games"
+    ],
+    [
+     "C",
+     "Robin Hood"
+    ],
+    [
+     "D",
+     "Divergent"
+    ]
+   ],
+   "a": 1,
+   "r": "The Hunger Games — Sunrise on the Reaping topped Thanksgiving weekend.",
+   "sec": "Emoji Decode",
+   "l": "🔤 Emoji Decode",
+   "big": true,
+   "k": "9"
+  },
+  {
+   "t": "list",
+   "e": "🏆",
+   "h": "The Hits · Thanksgiving 5-day",
+   "rows": [
+    [
+     "<b>Hunger Games: Sunrise on the Reaping</b> · week 2",
+     "$83.5M",
+     "top1"
+    ],
+    [
+     "<b>Focker-in-Law</b> · new",
+     "$39.5M"
+    ],
+    [
+     "<b>Hexed</b> · Disney animation, new",
+     "$32M"
+    ],
+    [
+     "<b>Ebenezer</b>",
+     "$12M"
+    ],
+    [
+     "<b>I Play Rocky</b>",
+     "$9M"
+    ]
+   ],
+   "z": "The whole holiday weekend made about $223M — roughly 23% below last year.",
+   "sec": "Hits",
+   "m": "The Hits · Thanksgiving 5-day",
+   "k": "10"
+  },
+  {
+   "t": "list",
+   "e": "💀",
+   "h": "The Flops",
+   "rows": [
+    [
+     "<b>Hexed</b> · Disney",
+     "Cost $200M+. Opened to $32M.",
+     "bad"
+    ],
+    [
+     "<b>The Cat in the Hat</b> · Warner Bros.",
+     "$90M budget, $20M opening",
+     "bad"
+    ],
+    [
+     "<b>Desert Warrior</b> · 2026’s biggest bomb",
+     "$150M budget. $742K worldwide. 💀",
+     "bad"
+    ]
+   ],
+   "z": "Hands up if you saw Desert Warrior. …All three of you.",
+   "sec": "Flops",
+   "m": "The Flops",
+   "k": "11"
+  },
+  {
+   "t": "score",
+   "e": "🏆",
+   "h": "Team standings",
+   "s": "Pop culture counts. Yes, really.",
+   "sec": "Score",
+   "m": "Team standings",
+   "k": "12"
+  },
+  {
+   "t": "poll",
+   "e": "🎤",
+   "q": "Which one would you actually pay full price to see?",
+   "o": [
+    [
+     "🏹",
+     "Hunger Games: Sunrise on the Reaping"
+    ],
+    [
+     "👴",
+     "Focker-in-Law"
+    ],
+    [
+     "🪄",
+     "Hexed"
+    ],
+    [
+     "📺",
+     "None — I’ll wait for streaming"
+    ]
+   ],
+   "z": "Pitch your pick to the room in 10 words or less. Go.",
+   "sec": "Wrap",
+   "v": true,
+   "k": "13"
+  }
+ ]
+}

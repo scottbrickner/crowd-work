@@ -1,0 +1,353 @@
+{
+ "id": "new-hire-warmup",
+ "title": "New hires: getting to know you",
+ "kick": "✋ Crowd Work · New Hires",
+ "datePill": "While we wait",
+ "foot": "",
+ "theme": {
+  "bg": "#5c1420",
+  "grad": "linear-gradient(160deg,#2a0a12,#5c1420 55%,#8b2525)",
+  "glow": "rgba(255,204,77,.26)",
+  "acc": "#ffcc4d",
+  "ink": "#2a0a12",
+  "top1": "rgba(255,204,77,.16)",
+  "bad": "rgba(255,80,80,.16)"
+ },
+ "meta": {
+  "cat": "icebreaker",
+  "mins": 5,
+  "needsPhones": false,
+  "refreshed": "2026-12-02",
+  "evergreen": true,
+  "howTo": "For a new-hire room. Press P first so phones can join while people settle. Polls: about 20 s each. The team pick only counts when linked to PCO day 1.",
+  "blurb": "Parking, snacks, shift energy, the Q word. Getting to know a new-hire room."
+ },
+ "slides": [
+  {
+   "t": "title",
+   "e": "👋",
+   "h": "While we wait…",
+   "s": "Phones out — scan the code and let’s see who’s in the room.",
+   "sec": "Start",
+   "m": "Welcome",
+   "k": "0"
+  },
+  {
+   "t": "score",
+   "e": "👥",
+   "h": "Pick your team!",
+   "s": "Choose a squad on your phone — points start at the first review round.",
+   "sec": "Warm-up",
+   "m": "Pick your team",
+   "k": "1"
+  },
+  {
+   "t": "poll",
+   "e": "🅿️",
+   "q": "How did parking go this morning?",
+   "o": [
+    [
+     "😎",
+     "First try. Main character energy."
+    ],
+    [
+     "🏁",
+     "Did laps like a NASCAR qualifier"
+    ],
+    [
+     "🕵️",
+     "Followed a stranger who looked confident"
+    ],
+    [
+     "🚶",
+     "Parked so far away it counts as cardio"
+    ],
+    [
+     "🚆",
+     "Took the train. Smugly."
+    ],
+    [
+     "📱",
+     "Still circling. Voting from the car."
+    ]
+   ],
+   "z": "If you followed someone confident: plot twist — they were also lost.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "2"
+  },
+  {
+   "t": "poll",
+   "e": "👵",
+   "q": "How would you explain your job to your grandma?",
+   "o": [
+    [
+     "🩺",
+     "Nurse: “I keep people alive, then write a novel about it”"
+    ],
+    [
+     "🤝",
+     "PCT: “I’m the reason the nurse hasn’t cried yet”"
+    ],
+    [
+     "🧑‍⚕️",
+     "APP: “Doctor-ish. Please stop asking.”"
+    ],
+    [
+     "💊",
+     "Pharmacy: “I professionally say no”"
+    ],
+    [
+     "🦿",
+     "Therapy: “I teach adults to walk, eat & talk. Again.”"
+    ],
+    [
+     "🏠",
+     "Case Mgmt: “I’m the exit strategy”"
+    ]
+   ],
+   "z": "Grandma still thinks everyone here is a doctor. Let her have this.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "3"
+  },
+  {
+   "t": "poll",
+   "e": "🐾",
+   "q": "Pick your shift energy:",
+   "o": [
+    [
+     "🐕",
+     "Golden retriever — happy to help!"
+    ],
+    [
+     "🐿️",
+     "Squirrel on espresso"
+    ],
+    [
+     "🦉",
+     "Night owl, emotionally and literally"
+    ],
+    [
+     "🐻",
+     "Don’t talk to me before coffee"
+    ],
+    [
+     "🐢",
+     "Slow, steady, never spills"
+    ],
+    [
+     "🐐",
+     "Will climb anything to find supplies"
+    ]
+   ],
+   "z": "Golden retrievers: your charge nurse already loves you. Bears: we’ll wait.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "4"
+  },
+  {
+   "t": "poll",
+   "e": "🖥️",
+   "q": "Which charting system are you coming from?",
+   "o": [
+    [
+     "🟦",
+     "Cerner / Oracle Health — home team"
+    ],
+    [
+     "🟩",
+     "Epic — welcome, refugee"
+    ],
+    [
+     "⬛",
+     "Meditech — vintage"
+    ],
+    [
+     "📝",
+     "Paper charts — respect, elder"
+    ],
+    [
+     "🗒️",
+     "Sticky notes and vibes"
+    ]
+   ],
+   "z": "Epic people: it’s okay to grieve. The support group meets at lunch.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "5"
+  },
+  {
+   "t": "poll",
+   "e": "😵",
+   "q": "Hardest part of week one so far?",
+   "o": [
+    [
+     "📸",
+     "My badge photo. I look like a hostage."
+    ],
+    [
+     "🔑",
+     "14 passwords. 0 memorized."
+    ],
+    [
+     "🚻",
+     "Locating a single bathroom"
+    ],
+    [
+     "🛗",
+     "The elevator that skips my floor on purpose"
+    ],
+    [
+     "📛",
+     "80 names. I’ve learned 3."
+    ],
+    [
+     "😎",
+     "Nothing. I’m thriving. (Suspicious.)"
+    ]
+   ],
+   "z": "If you said “thriving”: you haven’t met the elevators yet.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "6"
+  },
+  {
+   "t": "poll",
+   "e": "🍩",
+   "q": "What’s your shift snack strategy?",
+   "o": [
+    [
+     "🎂",
+     "Cake from a birthday party for a stranger"
+    ],
+    [
+     "🍕",
+     "Vendor pizza. No questions asked."
+    ],
+    [
+     "☕",
+     "Coffee is a food group"
+    ],
+    [
+     "🥗",
+     "Actual meal prep (show-off)"
+    ],
+    [
+     "🥨",
+     "Pocket pretzels. Don’t ask how old."
+    ]
+   ],
+   "z": "Pro tip: the break room fridge has a memory. Label your food.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "7"
+  },
+  {
+   "t": "poll",
+   "e": "🏆",
+   "q": "What will you be famous for here in six months?",
+   "o": [
+    [
+     "🍪",
+     "Bringing snacks — instantly beloved"
+    ],
+    [
+     "📛",
+     "Knowing everyone’s name — slightly unsettling"
+    ],
+    [
+     "🗺️",
+     "Still getting lost"
+    ],
+    [
+     "📧",
+     "Hitting Reply All to 4,000 people"
+    ],
+    [
+     "🧘",
+     "Staying calm in chaos (outwardly)"
+    ],
+    [
+     "🔌",
+     "Asking “who has a charger?”"
+    ]
+   ],
+   "z": "Reply All people: IT already knows your name.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "8"
+  },
+  {
+   "t": "poll",
+   "e": "🤫",
+   "q": "Have you ever said the “Q word” on shift?",
+   "o": [
+    [
+     "😇",
+     "Never. I’m not a monster."
+    ],
+    [
+     "💀",
+     "Once. They still talk about it."
+    ],
+    [
+     "📢",
+     "Whispered it. Still counts."
+    ],
+    [
+     "🔥",
+     "Every shift. I like chaos."
+    ],
+    [
+     "🙃",
+     "What’s the Q word?"
+    ]
+   ],
+   "z": "If you don’t know: never, EVER say “quiet.” …Oh no. I just said it.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "9"
+  },
+  {
+   "t": "poll",
+   "e": "🌕",
+   "q": "Full moon = busier shift?",
+   "o": [
+    [
+     "💯",
+     "Absolutely. It’s science."
+    ],
+    [
+     "🦉",
+     "Only on nights"
+    ],
+    [
+     "📊",
+     "The data says no…"
+    ],
+    [
+     "😤",
+     "…the data never worked a night shift"
+    ],
+    [
+     "🐺",
+     "Full moon + Friday = updating my will"
+    ]
+   ],
+   "z": "Evidence-based practice, meet vibes-based practice.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "10"
+  },
+  {
+   "t": "title",
+   "e": "🚀",
+   "h": "Let’s get into it.",
+   "s": "Phones stay out — they’ll wake up again for the review rounds.",
+   "sec": "Warm-up",
+   "m": "Back to the presentation",
+   "k": "11"
+  }
+ ]
+}

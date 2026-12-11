@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2a0a12">
+<title>Join · Crowd Warm-Up</title>
+<style>
+:root{--acc:#ffcc4d;--ink:#2a0a12}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%;background:#2a0a12}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#fff;background:linear-gradient(165deg,#2a0a12,#5c1420 60%,#8b2525) fixed;min-height:100vh;min-height:100dvh}
+.wrap{max-width:520px;margin:0 auto;padding:18px 16px 32px;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.code{background:rgba(255,255,255,.14);color:#fff;padding:5px 10px;border-radius:999px;letter-spacing:.1em}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#4ade80;margin-right:6px;vertical-align:middle}
+.dot.off{background:#f87171}
+.screen{flex:1;display:flex;flex-direction:column;justify-content:center;padding:18px 0;animation:pop .3s ease}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.big{font-size:64px;line-height:1;text-align:center}
+h1{font-size:28px;line-height:1.2;margin:14px 0 6px;text-align:center}
+p.sub{text-align:center;opacity:.85;font-size:17px;margin:4px 0}
+.q{font-size:22px;font-weight:800;line-height:1.25;margin:6px 0 16px}
+.qe{font-size:40px}
+.opts{display:grid;gap:8px}
+button.o{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:2px solid rgba(255,255,255,.18);background:rgba(255,255,255,.1);color:#fff;border-radius:14px;padding:12px 14px;font:inherit;font-size:17px;font-weight:700;min-height:54px;cursor:pointer;transition:transform .1s,background .2s}
+button.o:active{transform:scale(.98)}
+button.o .l{flex-shrink:0;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font-weight:900}
+button.o.sel{background:var(--acc);color:var(--ink);border-color:var(--acc)}
+button.o.sel .l{background:rgba(0,0,0,.15)}
+button.o.right{border-color:#4ade80;box-shadow:0 0 0 3px rgba(74,222,128,.35)}
+button.o:disabled{cursor:default}
+button.o.dim{opacity:.45}
+.note{margin-top:14px;text-align:center;font-size:15px;opacity:.85;min-height:22px}
+.result{margin-top:16px;border-radius:16px;padding:16px;font-size:19px;font-weight:800;text-align:center}
+.result.good{background:rgba(74,222,128,.2);border:2px solid #4ade80}
+.result.bad{background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.25)}
+form{display:flex;flex-direction:column;gap:12px;margin-top:18px}
+input{font:inherit;font-size:34px;font-weight:900;letter-spacing:.3em;text-align:center;text-transform:uppercase;padding:14px;border-radius:16px;border:2px solid rgba(255,255,255,.25);background:rgba(0,0,0,.25);color:#fff;width:100%}
+.go{border:0;border-radius:16px;padding:16px;font:inherit;font-size:19px;font-weight:900;background:var(--acc);color:var(--ink);cursor:pointer}
+.err{color:#fecaca;text-align:center;min-height:20px;font-size:15px}
+.foot{text-align:center;font-size:11px;opacity:.5;margin-top:12px}
+.tchip{margin-top:10px;align-self:flex-start;font-size:13px;font-weight:800;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.12);border:2px solid var(--tc,#fff)}
+.q.big{font-size:52px;letter-spacing:.05em;line-height:1.15}
+.teams{display:grid;gap:10px;margin-top:16px}
+button.t{display:flex;align-items:center;gap:14px;width:100%;border:3px solid var(--tc);background:rgba(255,255,255,.08);color:#fff;border-radius:18px;padding:16px;font:inherit;font-size:20px;font-weight:850;cursor:pointer;text-align:left}
+button.t span{font-size:34px}
+.conf{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.conf .ch{grid-column:1/-1;font-size:15px;font-weight:800;opacity:.85;text-align:center}
+button.cb{border:2px solid rgba(255,255,255,.25);background:rgba(0,0,0,.2);color:#fff;border-radius:14px;padding:12px;font:inherit;font-size:17px;font-weight:800;cursor:pointer}
+button.cb.sel{background:#fff;color:var(--ink);border-color:#fff}
+.rank{margin-top:14px;text-align:center;font-size:22px;font-weight:900}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span class="kick">🩺 Crowd Work</span><span class="code" hidden><span class="dot"></span><span class="ctext"></span></span></div>
+  <div class="tchip" hidden></div>
+  <div id="app" class="screen"></div>
+  <div class="foot">Anonymous · no names or info collected</div>
+</div>
+<script>
+(function(){
+  var SB='https://ixzjhchfgicxgaqhmkku.supabase.co/rest/v1/rpc/', KEY='sb_publishable_5MEQDil_WX4DGO0SHK099w_mSYoOMYA';
+  var DEF_TEAMS=[{e:'💙',n:'Team “Not Today”',c:'#5aa9ff'},{e:'⚡',n:'Zoll Patrol',c:'#ffcc4d'},{e:'🧠',n:'CVA Commandos',c:'#c58cff'},{e:'🏥',n:'Not-the-ER Team',c:'#4ade80'}];
+  var TEAMS=DEF_TEAMS, team=null, decided=false;
+  /* The deck sends teams in its state: 0 = no teams, [..] = its own teams, null/absent = the original teams. */
+  function decideTeams(s){
+    if(!s||s.kind==='lobby')return false;
+    decided=true;
+    if(s.teams===0){TEAMS=[];return true}
+    TEAMS=Array.isArray(s.teams)&&s.teams.length?s.teams:DEF_TEAMS;
+    var tv=getv('cw_team_'+code);
+    if(tv==null||tv===''||!TEAMS[+tv]){pickTeam();return false}
+    team=+tv;showChip();return true;
+  }
+  var app=document.getElementById('app'), code=null, S=null, lastT=null, timer=null, fails=0, renderedKey='';
+  function rpc(fn,body){return fetch(SB+fn,{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){
+    if(!r.ok)return r.text().then(function(t){var m=t;try{m=JSON.parse(t).message||t}catch(e){}throw new Error(m)});
+    return r.status===204?null:r.text().then(function(t){return t?JSON.parse(t):null})})}
+  function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+  var mem={};
+  function getv(k){var v=ls(k);return v!=null?v:mem[k]}
+  function setv(k,v){mem[k]=v;ls(k,v)}
+  function uuid(){if(window.crypto&&crypto.randomUUID)return crypto.randomUUID();
+    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,function(c){var r=Math.random()*16|0;return(c==='x'?r:(r&3|8)).toString(16)})}
+  var voter=getv('cw_voter');if(!voter){voter=uuid();setv('cw_voter',voter)}
+  function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+  function clear(){app.innerHTML='';app.style.animation='none';void app.offsetWidth;app.style.animation=''}
+
+  function askCode(msg){
+    clear();
+    app.appendChild(el('div','big','📱'));
+    app.appendChild(el('h1',null,'Join the session'));
+    app.appendChild(el('p','sub','Enter the code on the big screen'));
+    var f=el('form'),i=el('input');i.maxLength=4;i.autocomplete='off';i.autocapitalize='characters';i.placeholder='CODE';i.value=code||'';
+    var e=el('div','err',msg||''),b=el('button','go','Join ▶');b.type='submit';
+    f.appendChild(i);f.appendChild(b);f.appendChild(e);app.appendChild(f);
+    f.onsubmit=function(ev){ev.preventDefault();var c=i.value.trim().toUpperCase();if(c.length!==4){e.textContent='Codes are 4 letters/numbers.';return}
+      b.disabled=true;rpc('cw_get_state',{p_code:c}).then(function(s){if(!s){b.disabled=false;e.textContent='No room with that code. Check the screen?';return}
+        code=c;try{history.replaceState(null,'','?c='+c)}catch(x){}start()}).catch(function(){b.disabled=false;e.textContent='Can’t connect. Try Wi-Fi or cellular.'})};
+  }
+
+  function start(){
+    document.querySelector('.code').hidden=false;document.querySelector('.ctext').textContent=code;
+    poll();
+  }
+  function showChip(){var c=document.querySelector('.tchip'),T=TEAMS[team];c.hidden=false;c.style.setProperty('--tc',T.c);c.textContent=T.e+' '+T.n}
+  function pickTeam(){
+    clear();
+    app.appendChild(el('div','big','👥'));
+    app.appendChild(el('h1',null,'Pick your team'));
+    app.appendChild(el('p','sub','Points = your team’s % correct on every trivia question.'));
+    var box=el('div','teams'),e=el('div','err');
+    TEAMS.forEach(function(T,k){var b=el('button','t');b.type='button';b.style.setProperty('--tc',T.c);b.appendChild(el('span',null,T.e));b.appendChild(document.createTextNode(T.n));
+      b.onclick=function(){box.querySelectorAll('button').forEach(function(x){x.disabled=true});
+        rpc('cw_join',{p_code:code,p_voter:voter,p_team:k}).then(function(t){team=(t==null?k:+t);setv('cw_team_'+code,team);showChip();renderedKey='';poll()})
+          .catch(function(){box.querySelectorAll('button').forEach(function(x){x.disabled=false});e.textContent='Couldn’t join — tap again.'})};
+      box.appendChild(b)});
+    app.appendChild(box);app.appendChild(e);
+  }
+  function poll(){
+    clearTimeout(timer);
+    rpc('cw_get_state',{p_code:code}).then(function(s){
+      fails=0;document.querySelector('.dot').className='dot';
+      if(!s){askCode('That session has ended.');return}
+      if(!decided){if(!decideTeams(s)){if(decided)return;S=s;if(s._t!==lastT){lastT=s._t;render()}timer=setTimeout(poll,1500);return}}
+      if(s._t!==lastT){lastT=s._t;S=s;render()}
+      timer=setTimeout(poll,document.hidden?5000:1500);
+    }).catch(function(){fails++;document.querySelector('.dot').className='dot off';timer=setTimeout(poll,Math.min(8000,1500*fails))});
+  }
+  document.addEventListener('visibilitychange',function(){if(!document.hidden&&code)poll()});
+
+  function theme(){if(S.acc){document.documentElement.style.setProperty('--acc',S.acc)}if(S.kick)document.querySelector('.kick').textContent=S.kick}
+
+  function render(){
+    theme();
+    var k=S.kind,key=k+'|'+(S.qkey||S.i)+'|'+S.open+'|'+S.reveal;
+    if(key===renderedKey)return;renderedKey=key;
+    clear();
+    if(k==='vote')return renderVote();
+    if(k==='score'){
+      app.appendChild(el('div','big','🏆'));
+      app.appendChild(el('h1',null,'Scoreboard’s up!'));
+      var rk=el('div','rank','');app.appendChild(rk);
+      if(team!=null&&TEAMS[team])rpc('cw_scores',{p_code:code}).then(function(r){if(!r||!r.teams)return;var ts=r.teams.slice().sort(function(a,b){return b.points-a.points});
+        var pos=ts.findIndex(function(x){return x.team===team});var me=ts[pos];rk.textContent=TEAMS[team].e+' '+TEAMS[team].n+': '+me.points+' pts · '+['1st 👑','2nd','3rd','4th'][pos]}).catch(function(){});
+      return;
+    }
+    if(k==='hands'){
+      app.appendChild(el('div','big','👀'));
+      app.appendChild(el('h1',null,'Eyes on the big screen!'));
+      if(S.q)app.appendChild(el('p','sub',S.q));
+      app.appendChild(el('p','sub','Next vote pops up here automatically.'));
+      return;
+    }
+    app.appendChild(el('div','big',S.e||'👀'));
+    app.appendChild(el('h1',null,k==='lobby'?'You’re in!':'You’re in! Eyes up front.'));
+    app.appendChild(el('p','sub','Questions will pop up here when it’s time to vote.'));
+  }
+
+  function renderVote(){
+    if(S.conf||S.hold)return renderConf();
+    var mine=getv('cw_v_'+code+'_'+S.qkey);mine=mine==null?null:+mine;
+    if(!S.big){var head=el('div');head.appendChild(el('span','qe',S.e||'🧠'));app.appendChild(head);}
+    app.appendChild(el('div','q'+(S.big?' big':''),S.q));
+    if(!S.open&&!S.reveal){app.appendChild(el('p','sub','Get ready… answers coming up 👀'));return}
+    var box=el('div','opts'),note=el('div','note');
+    S.opts.forEach(function(o,idx){
+      var b=el('button','o');b.type='button';
+      if(S.letters)b.appendChild(el('span','l','ABCDEFGHIJ'[idx]));
+      b.appendChild(el('span',null,o));
+      if(mine===idx)b.classList.add('sel');
+      if(S.reveal){b.disabled=true;if(S.answer!=null){if(idx===S.answer)b.classList.add('right');else if(mine!==idx)b.classList.add('dim')}}
+      b.onclick=function(){if(!S.open)return;
+        var prev=mine;mine=idx;setv('cw_v_'+code+'_'+S.qkey,idx);
+        box.querySelectorAll('.o').forEach(function(x,j){x.classList.toggle('sel',j===idx)});
+        note.textContent='Sending…';
+        rpc('cw_vote',{p_code:code,p_voter:voter,p_qkey:S.qkey,p_choice:idx}).then(function(){note.textContent='✅ Locked in. You can change it until the reveal.';if(navigator.vibrate)navigator.vibrate(15)})
+          .catch(function(e){mine=prev;note.textContent=/closed/.test(e.message)?'⏱️ Voting just closed!':'Couldn’t send — tap again.';
+            box.querySelectorAll('.o').forEach(function(x,j){x.classList.toggle('sel',j===prev)})})};
+      box.appendChild(b);
+    });
+    app.appendChild(box);
+    if(S.reveal){
+      if(S.answer!=null){
+        var r=el('div','result '+(mine===S.answer?'good':'bad'),mine==null?'👀 Answer’s on the big screen!':mine===S.answer?('🎉 You got it!'+(team!=null?' Points for '+TEAMS[team].e+' '+TEAMS[team].n+'.':'')):'😅 Not this time — check the big screen');
+        app.appendChild(r);
+      }else app.appendChild(el('div','result bad','📊 Results are up on the big screen!'));
+    }else{note.textContent=mine!=null?'✅ Locked in. You can change it until the reveal.':'Tap your answer';app.appendChild(note)}
+  }
+
+  /* Scenario questions: answer + "how sure?" in one vote (choice = answer + n*c; c 0 sure, 1 guessing, 2 not rated). */
+  function renderConf(){
+    var n=S.nopt||S.opts.length, raw=getv('cw_v_'+code+'_'+S.qkey);raw=raw==null?null:+raw;
+    var idx=raw==null?null:raw%n, cf=raw==null?2:Math.floor(raw/n);
+    if(!S.big){var head=el('div');head.appendChild(el('span','qe',S.e||'🧠'));app.appendChild(head);}
+    app.appendChild(el('div','q',S.q));
+    if(!S.open&&!S.reveal){app.appendChild(el('p','sub','Get ready… answers coming up 👀'));return}
+    var box=el('div','opts'),cbox=el('div','conf'),note=el('div','note');
+    var opts=S.opts.slice(0,n);
+    function send(){
+      var choice=idx+n*cf;setv('cw_v_'+code+'_'+S.qkey,choice);note.textContent='Sending…';
+      rpc('cw_vote',{p_code:code,p_voter:voter,p_qkey:S.qkey,p_choice:choice}).then(function(){
+        note.textContent=cf===2?'✅ Got it — now: how sure are you?':(S.hold?'✅ Locked in. We’ll come back to this one.':'✅ Locked in. You can change it until the reveal.');if(navigator.vibrate)navigator.vibrate(15)})
+        .catch(function(e){note.textContent=/closed/.test(e.message)?'⏱️ Voting just closed!':'Couldn’t send — tap again.'})}
+    function paint(){
+      box.querySelectorAll('.o').forEach(function(x,j){x.classList.toggle('sel',j===idx)});
+      cbox.style.display=idx==null?'none':'';
+      cbox.querySelectorAll('button').forEach(function(x,j){x.classList.toggle('sel',j===cf)});
+    }
+    opts.forEach(function(o,j){
+      var b=el('button','o');b.type='button';
+      if(S.letters)b.appendChild(el('span','l','ABCDEFGHIJ'[j]));
+      b.appendChild(el('span',null,o));
+      if(S.reveal){b.disabled=true;if(S.answer!=null){if(j===S.answer)b.classList.add('right');else if(idx!==j)b.classList.add('dim')}}
+      b.onclick=function(){if(!S.open)return;idx=j;paint();send()};
+      box.appendChild(b);
+    });
+    app.appendChild(box);
+    cbox.appendChild(el('div','ch','How sure are you?'));
+    [['😎','Sure'],['🤔','Guessing']].forEach(function(c,j){
+      var b=el('button','cb');b.type='button';b.textContent=c[0]+' '+c[1];
+      if(S.reveal)b.disabled=true;
+      b.onclick=function(){if(!S.open||idx==null)return;cf=j;paint();send()};
+      cbox.appendChild(b)});
+    app.appendChild(cbox);paint();
+    if(S.reveal){
+      var r;
+      if(idx==null)r=el('div','result bad','👀 Answer’s on the big screen!');
+      else if(idx===S.answer)r=el('div','result good',cf===0?'🎉 Right — and you knew it.':'🎉 Right! Trust that gut next time.');
+      else r=el('div','result bad',cf===0?'⚠️ Confident, but not this time — this is the one to remember.':'😅 Not this time — check the big screen.');
+      app.appendChild(r);
+    }else{if(!note.textContent)note.textContent=S.hold?'Pick one — no answer reveal yet. We’ll come back to it.':(idx==null?'Tap your answer':'');app.appendChild(note)}
+  }
+
+  var m=/[?&]c=([A-Za-z0-9]{4})/.exec(location.search);
+  if(m){code=m[1].toUpperCase();start()}else askCode();
+})();
+</script>
+</body>
+</html>

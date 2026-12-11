@@ -1,0 +1,406 @@
+{
+ "id": "trending-tv-series",
+ "title": "TV — Hits & Guilty Pleasures",
+ "kick": "📺 Crowd Work · Binge Watch",
+ "datePill": "Netflix Top 10 · Nov 23–29",
+ "foot": "Netflix Top 10 (Nov 23–29, 2026), Nielsen Streaming Top 10 (Nov 2–8, 2026)",
+ "theme": {
+  "bg": "#0b2c45",
+  "grad": "linear-gradient(160deg,#071a2b,#0b2c45 55%,#0d3b4a)",
+  "glow": "rgba(127,227,255,.20)",
+  "acc": "#7fe3ff",
+  "ink": "#071a2b",
+  "top1": "rgba(127,227,255,.16)",
+  "bad": "rgba(255,170,90,.16)"
+ },
+ "meta": {
+  "cat": "popculture",
+  "mins": 10,
+  "needsPhones": false,
+  "refreshed": "2026-12-02",
+  "evergreen": false,
+  "howTo": "Press P for the QR. Polls: read it, about 20 s, Space to reveal. Rows on the lists reveal one at a time. Fine with hands if phones are slow.",
+  "blurb": "What everyone is streaming: polls, guess the show, guilty pleasures."
+ },
+ "slides": [
+  {
+   "t": "title",
+   "e": "🛋️",
+   "h": "Binge Watch",
+   "s": "What the room is watching (and won’t admit to)",
+   "sec": "Start",
+   "m": "Intro",
+   "k": "0"
+  },
+  {
+   "t": "poll",
+   "e": "🌅",
+   "q": "Latest you’ve stayed up for “one more episode”?",
+   "o": [
+    [
+     "😇",
+     "Before midnight. Responsible."
+    ],
+    [
+     "🌙",
+     "1–2 AM"
+    ],
+    [
+     "🌅",
+     "Watched the sun come up"
+    ],
+    [
+     "🦉",
+     "Night shift — what’s “late”?"
+    ]
+   ],
+   "z": "Night shift: “one more episode” is just your lunch break.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "1"
+  },
+  {
+   "t": "poll",
+   "e": "🦃",
+   "q": "What did your family watch over Thanksgiving?",
+   "o": [
+    [
+     "🏈",
+     "Football"
+    ],
+    [
+     "🎈",
+     "The parade"
+    ],
+    [
+     "🎄",
+     "A Christmas movie already"
+    ],
+    [
+     "😬",
+     "Something awkward with Grandma"
+    ],
+    [
+     "🗣️",
+     "Nothing — we just argued"
+    ]
+   ],
+   "z": "Awkward-with-Grandma people: did she ask you to explain the plot? Twice?",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "2"
+  },
+  {
+   "t": "poll",
+   "e": "🩺",
+   "q": "Which medical show makes you yell at the TV most?",
+   "o": [
+    [
+     "💘",
+     "Grey’s Anatomy"
+    ],
+    [
+     "⏱️",
+     "The Pitt"
+    ],
+    [
+     "💊",
+     "House"
+    ],
+    [
+     "🚒",
+     "Chicago Med"
+    ],
+    [
+     "🎸",
+     "Scrubs (it’s a documentary)"
+    ]
+   ],
+   "z": "TV codes: three compressions, one dramatic shock, and everybody’s fine. Sure.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "3"
+  },
+  {
+   "t": "poll",
+   "e": "💸",
+   "q": "How many streaming services are you paying for?",
+   "o": [
+    [
+     "🔑",
+     "Zero — I use someone’s password"
+    ],
+    [
+     "1️⃣",
+     "1–2"
+    ],
+    [
+     "3️⃣",
+     "3–4"
+    ],
+    [
+     "🤑",
+     "5 or more"
+    ],
+    [
+     "🙈",
+     "I’m afraid to check"
+    ]
+   ],
+   "z": "If you picked “afraid to check”: tonight’s homework is checking.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "4"
+  },
+  {
+   "t": "trivia",
+   "e": "🏆",
+   "q": "Guess: Netflix’s most-watched English show last week?",
+   "o": [
+    [
+     "A",
+     "The Hunting Wives — S2"
+    ],
+    [
+     "B",
+     "The Trials of Karen Read"
+    ],
+    [
+     "C",
+     "Black Doves — S2"
+    ],
+    [
+     "D",
+     "WWE Raw"
+    ]
+   ],
+   "a": 1,
+   "r": "The Trials of Karen Read — 13M views, more than double the #2 show.",
+   "sec": "Guess",
+   "k": "5"
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "q": "🩺❤️🌧️🔪",
+   "o": [
+    [
+     "A",
+     "The Pitt"
+    ],
+    [
+     "B",
+     "House"
+    ],
+    [
+     "C",
+     "Grey’s Anatomy"
+    ],
+    [
+     "D",
+     "Scrubs"
+    ]
+   ],
+   "a": 2,
+   "r": "Grey’s Anatomy — 20+ seasons of Seattle rain and surgery. Not a clinical reference.",
+   "sec": "Emoji Decode",
+   "l": "🔤 Emoji Decode",
+   "big": true,
+   "k": "6"
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "q": "☕🛋️👫👫👫",
+   "o": [
+    [
+     "A",
+     "Seinfeld"
+    ],
+    [
+     "B",
+     "Friends"
+    ],
+    [
+     "C",
+     "How I Met Your Mother"
+    ],
+    [
+     "D",
+     "New Girl"
+    ]
+   ],
+   "a": 1,
+   "r": "Friends. Could this BE any more of a break-room debate?",
+   "sec": "Emoji Decode",
+   "l": "🔤 Emoji Decode",
+   "big": true,
+   "k": "7"
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "q": "🚲🔦🧇🙃",
+   "o": [
+    [
+     "A",
+     "Stranger Things"
+    ],
+    [
+     "B",
+     "Wednesday"
+    ],
+    [
+     "C",
+     "Supernatural"
+    ],
+    [
+     "D",
+     "Dark"
+    ]
+   ],
+   "a": 0,
+   "r": "Stranger Things — bikes, flashlights, waffles, and the Upside Down.",
+   "sec": "Emoji Decode",
+   "l": "🔤 Emoji Decode",
+   "big": true,
+   "k": "8"
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "q": "💍🙈🧱💬",
+   "o": [
+    [
+     "A",
+     "The Bachelor"
+    ],
+    [
+     "B",
+     "Love Is Blind"
+    ],
+    [
+     "C",
+     "Married at First Sight"
+    ],
+    [
+     "D",
+     "90 Day Fiancé"
+    ]
+   ],
+   "a": 1,
+   "r": "Love Is Blind — engaged through a wall. Bold strategy.",
+   "sec": "Emoji Decode",
+   "l": "🔤 Emoji Decode",
+   "big": true,
+   "k": "9"
+  },
+  {
+   "t": "list",
+   "e": "🏆",
+   "h": "The Hits · Netflix, Nov 23–29",
+   "rows": [
+    [
+     "<b>The Trials of Karen Read</b> · true crime",
+     "13.0M views",
+     "top1"
+    ],
+    [
+     "<b>The Body</b>",
+     "5.7M"
+    ],
+    [
+     "<b>From</b> · S1",
+     "4.4M"
+    ],
+    [
+     "<b>The Hunting Wives</b> · S2",
+     "4.2M in 4 days"
+    ],
+    [
+     "<b>Nate Bargatze: Good For Nathan</b> · comedy",
+     "3.9M"
+    ],
+    [
+     "<b>Black Doves</b> · S2",
+     "2.4M"
+    ]
+   ],
+   "z": "Netflix’s #1 title overall? An animated movie called Steps — 20.5M views.",
+   "sec": "Hits",
+   "m": "The Hits · Netflix, Nov 23–29",
+   "k": "10"
+  },
+  {
+   "t": "list",
+   "e": "🙈",
+   "h": "The Guilty Pleasures",
+   "rows": [
+    [
+     "<b>Salish’s 12 Games of Christmas</b>",
+     "#6 · 3.6M views. You know who you are.",
+     "bad"
+    ],
+    [
+     "<b>Stranded with my Mother-in-Law</b> · S4",
+     "Top 10. Too soon after Thanksgiving?",
+     "bad"
+    ],
+    [
+     "<b>WWE Raw</b>",
+     "Top 10. Every. Single. Week.",
+     "bad"
+    ],
+    [
+     "<b>Love Is Blind</b>",
+     "#1 on Nielsen US in early Nov · 691M minutes",
+     "bad"
+    ]
+   ],
+   "z": "Keep your hand up if you’d admit any of these to your manager.",
+   "sec": "Guilty pleasures",
+   "m": "The Guilty Pleasures",
+   "k": "11"
+  },
+  {
+   "t": "score",
+   "e": "🏆",
+   "h": "Team standings",
+   "s": "Pop culture counts. Yes, really.",
+   "sec": "Score",
+   "m": "Team standings",
+   "k": "12"
+  },
+  {
+   "t": "poll",
+   "e": "🎤",
+   "q": "Which show should the whole room start tonight?",
+   "o": [
+    [
+     "⚖️",
+     "The Trials of Karen Read"
+    ],
+    [
+     "🔫",
+     "The Hunting Wives"
+    ],
+    [
+     "🌲",
+     "From"
+    ],
+    [
+     "🕊️",
+     "Black Doves"
+    ],
+    [
+     "💍",
+     "Love Is Blind (no judgment)"
+    ]
+   ],
+   "z": "Pitch it in one sentence. Spoilers = charting the rest of the shift.",
+   "sec": "Wrap",
+   "v": true,
+   "k": "13"
+  }
+ ]
+}
