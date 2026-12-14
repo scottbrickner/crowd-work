@@ -1,0 +1,279 @@
+{
+ "id": "this-or-that",
+ "title": "This or That: Shift Edition",
+ "kick": "⚖️ Crowd Work · This or That",
+ "datePill": "Icebreaker",
+ "foot": "",
+ "theme": {
+  "bg": "#0c3b3a",
+  "grad": "linear-gradient(160deg,#061f1f,#0c3b3a 55%,#13615c)",
+  "glow": "rgba(127,240,208,.26)",
+  "acc": "#7ff0d0",
+  "ink": "#061f1f",
+  "top1": "rgba(127,240,208,.16)",
+  "bad": "rgba(255,80,80,.16)"
+ },
+ "meta": {
+  "cat": "icebreaker",
+  "needsPhones": false,
+  "refreshed": "2026-12-14",
+  "evergreen": true,
+  "howTo": "Rapid-fire: read it, about 10 s per vote, reveal, move on. Works with hands (left side / right side of the room).",
+  "blurb": "Two choices, no fence-sitting: nights or days, stairs or elevator, sweet or salty."
+ },
+ "slides": [
+  {
+   "t": "title",
+   "e": "⚖️",
+   "h": "This or That",
+   "s": "Two choices. No fence-sitting. Phones or hands.",
+   "sec": "Start",
+   "m": "Welcome",
+   "k": "this-o-0",
+   "short": true
+  },
+  {
+   "t": "poll",
+   "e": "🌙",
+   "q": "Nights or days?",
+   "o": [
+    [
+     "🌙",
+     "Nights. The quiet is a lie, but I love it."
+    ],
+    [
+     "☀️",
+     "Days. I like sunlight and the cafeteria open."
+    ]
+   ],
+   "z": "Whatever the split, the staffing office just smiled.",
+   "sec": "This or that",
+   "v": true,
+   "k": "this-o-1",
+   "short": true
+  },
+  {
+   "t": "poll",
+   "e": "🪜",
+   "q": "Stairs or elevator?",
+   "o": [
+    [
+     "🪜",
+     "Stairs. It's my whole workout."
+    ],
+    [
+     "🛗",
+     "Elevator. I'll walk plenty on shift."
+    ]
+   ],
+   "z": "Stairs people: we see you. We're tired just watching.",
+   "sec": "This or that",
+   "v": true,
+   "k": "this-o-2",
+   "short": true
+  },
+  {
+   "t": "poll",
+   "e": "☕",
+   "q": "Coffee or tea?",
+   "o": [
+    [
+     "☕",
+     "Coffee. Non-negotiable."
+    ],
+    [
+     "🍵",
+     "Tea. I'm calm. Mostly."
+    ]
+   ],
+   "z": "The coffee people answered first. Obviously.",
+   "sec": "This or that",
+   "v": true,
+   "k": "this-o-3"
+  },
+  {
+   "t": "poll",
+   "e": "🍫",
+   "q": "Shift snack: sweet or salty?",
+   "o": [
+    [
+     "🍫",
+     "Sweet. Chocolate is a food group."
+    ],
+    [
+     "🥨",
+     "Salty. Chips, pretzels, the works."
+    ]
+   ],
+   "z": "Unit potluck planning, solved.",
+   "sec": "This or that",
+   "v": true,
+   "k": "this-o-4",
+   "short": true
+  },
+  {
+   "t": "poll",
+   "e": "⏰",
+   "q": "Early or exactly on time?",
+   "o": [
+    [
+     "🐦",
+     "Early. I need to settle in."
+    ],
+    [
+     "🎯",
+     "Exactly on time. Precision."
+    ]
+   ],
+   "z": "Early birds: you've already found the good parking.",
+   "sec": "This or that",
+   "v": true,
+   "k": "this-o-5"
+  },
+  {
+   "t": "poll",
+   "e": "📱",
+   "q": "Text or call?",
+   "o": [
+    [
+     "💬",
+     "Text. Always text."
+    ],
+    [
+     "📞",
+     "Call. Faster than typing."
+    ]
+   ],
+   "z": "If you picked call, someone in this room just flinched.",
+   "sec": "This or that",
+   "v": true,
+   "k": "this-o-6",
+   "short": true
+  },
+  {
+   "t": "poll",
+   "e": "🏖️",
+   "q": "Beach or mountains?",
+   "o": [
+    [
+     "🏖️",
+     "Beach"
+    ],
+    [
+     "🏔️",
+     "Mountains"
+    ]
+   ],
+   "z": "In LA you can do both in one day. Show-offs.",
+   "sec": "This or that",
+   "v": true,
+   "k": "this-o-7"
+  },
+  {
+   "t": "poll",
+   "e": "🐶",
+   "q": "Dogs or cats?",
+   "o": [
+    [
+     "🐶",
+     "Dogs"
+    ],
+    [
+     "🐱",
+     "Cats"
+    ]
+   ],
+   "z": "Fish people: we're sorry you weren't an option.",
+   "sec": "This or that",
+   "v": true,
+   "k": "this-o-8",
+   "short": true
+  },
+  {
+   "t": "poll",
+   "e": "🪟",
+   "q": "Window seat or aisle?",
+   "o": [
+    [
+     "🪟",
+     "Window. I want the view."
+    ],
+    [
+     "🚶",
+     "Aisle. Freedom to stand up."
+    ]
+   ],
+   "z": "Window people own the armrest. That's the deal.",
+   "sec": "This or that",
+   "v": true,
+   "k": "this-o-9"
+  },
+  {
+   "t": "poll",
+   "e": "🎧",
+   "q": "Music while you work, or silence?",
+   "o": [
+    [
+     "🎧",
+     "Music. Something has to drown out the beeping."
+    ],
+    [
+     "🤫",
+     "Silence. My brain is loud enough."
+    ]
+   ],
+   "z": "Either way, someone will hum the pump alarm later.",
+   "sec": "This or that",
+   "v": true,
+   "k": "this-o-10"
+  },
+  {
+   "t": "poll",
+   "e": "🥞",
+   "q": "Breakfast for dinner?",
+   "o": [
+    [
+     "🥞",
+     "Yes"
+    ],
+    [
+     "🧇",
+     "Absolutely yes"
+    ]
+   ],
+   "z": "Trick question. There was no wrong answer.",
+   "sec": "This or that",
+   "v": true,
+   "k": "this-o-11"
+  },
+  {
+   "t": "poll",
+   "e": "📝",
+   "q": "Your to-do list lives on…",
+   "o": [
+    [
+     "📝",
+     "Paper, folded into a pocket"
+    ],
+    [
+     "📱",
+     "My phone"
+    ]
+   ],
+   "z": "Paper people: check your pockets before the laundry does.",
+   "sec": "This or that",
+   "v": true,
+   "k": "this-o-12"
+  },
+  {
+   "t": "title",
+   "e": "🙌",
+   "h": "That's the room.",
+   "s": "Now we know who to sit next to at lunch.",
+   "sec": "Wrap",
+   "m": "Back to the session",
+   "k": "this-o-13",
+   "short": true
+  }
+ ]
+}

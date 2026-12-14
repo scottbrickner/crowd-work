@@ -1,0 +1,276 @@
+{
+ "id": "two-truths-and-a-lie",
+ "title": "Two Truths and a Lie",
+ "kick": "🕵️ Crowd Work · Two Truths and a Lie",
+ "datePill": "Icebreaker",
+ "foot": "",
+ "theme": {
+  "bg": "#1d1650",
+  "grad": "linear-gradient(160deg,#0e0a2b,#1d1650 55%,#3a2a80)",
+  "glow": "rgba(255,211,107,.26)",
+  "acc": "#ffd36b",
+  "ink": "#0e0a2b",
+  "top1": "rgba(255,211,107,.16)",
+  "bad": "rgba(255,80,80,.16)"
+ },
+ "meta": {
+  "cat": "icebreaker",
+  "needsPhones": false,
+  "refreshed": "2026-12-14",
+  "evergreen": true,
+  "howTo": "Phones vote on the lie (letters A–C), or hands for A, B, C. Reveal, then read the one-liner. Have your own two truths and a lie ready for the last round.",
+  "blurb": "Body, nursing history, LA, space. Two are true, one is a lie. Ends with the facilitator's own."
+ },
+ "slides": [
+  {
+   "t": "title",
+   "e": "🕵️",
+   "h": "Two Truths and a Lie",
+   "s": "Two of these are true. One is a lie. Phones or hands: which is the lie?",
+   "sec": "Start",
+   "m": "Welcome",
+   "k": "two-tr-0",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🦴",
+   "l": "🕵️ Spot the lie",
+   "q": "Your body",
+   "o": [
+    [
+     "A",
+     "An adult skeleton has 206 bones."
+    ],
+    [
+     "B",
+     "You only use about 10% of your brain."
+    ],
+    [
+     "C",
+     "Your stomach lining replaces itself every few days."
+    ]
+   ],
+   "a": 1,
+   "r": "The lie: B. Brain scans show activity all over the brain; the 10% figure is a myth.",
+   "sec": "Spot the lie",
+   "k": "two-tr-1",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🩺",
+   "l": "🕵️ Spot the lie",
+   "q": "Nursing history",
+   "o": [
+    [
+     "A",
+     "Florence Nightingale was a pioneer of statistical charts."
+    ],
+    [
+     "B",
+     "Surgical rubber gloves were first made for a nurse whose hands reacted to the disinfectant."
+    ],
+    [
+     "C",
+     "The nurse's cap was invented to keep hair out of IV lines."
+    ]
+   ],
+   "a": 2,
+   "r": "The lie: C. Caps came from religious and uniform traditions, long before IV lines. The gloves story is true: Johns Hopkins, 1890.",
+   "sec": "Spot the lie",
+   "k": "two-tr-2",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🔬",
+   "l": "🕵️ Spot the lie",
+   "q": "Medicine firsts",
+   "o": [
+    [
+     "A",
+     "The first X-ray of a person was Thomas Edison's foot."
+    ],
+    [
+     "B",
+     "The first stethoscope was a rolled-up tube of paper."
+    ],
+    [
+     "C",
+     "Ignaz Semmelweis cut maternal deaths in the 1840s by pushing handwashing."
+    ]
+   ],
+   "a": 0,
+   "r": "The lie: A. The famous first X-ray was of Anna Bertha Röntgen's hand, in 1895.",
+   "sec": "Spot the lie",
+   "k": "two-tr-3"
+  },
+  {
+   "t": "trivia",
+   "e": "🌴",
+   "l": "🕵️ Spot the lie",
+   "q": "Los Angeles",
+   "o": [
+    [
+     "A",
+     "LA's first freeway was the Arroyo Seco Parkway, now part of the 110."
+    ],
+    [
+     "B",
+     "The Hollywood sign first read HOLLYWOODLAND."
+    ],
+    [
+     "C",
+     "LA has hosted the Summer Olympics only once."
+    ]
+   ],
+   "a": 2,
+   "r": "The lie: C. LA hosted in 1932 and 1984, and hosts again in 2028.",
+   "sec": "Spot the lie",
+   "k": "two-tr-4",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🐙",
+   "l": "🕵️ Spot the lie",
+   "q": "Animals",
+   "o": [
+    [
+     "A",
+     "Octopuses have three hearts."
+    ],
+    [
+     "B",
+     "Goldfish have a three-second memory."
+    ],
+    [
+     "C",
+     "A group of flamingos is called a flamboyance."
+    ]
+   ],
+   "a": 1,
+   "r": "The lie: B. Goldfish can remember things for months.",
+   "sec": "Spot the lie",
+   "k": "two-tr-5"
+  },
+  {
+   "t": "trivia",
+   "e": "🍌",
+   "l": "🕵️ Spot the lie",
+   "q": "Food",
+   "o": [
+    [
+     "A",
+     "Eating lots of carrots lets you see in the dark."
+    ],
+    [
+     "B",
+     "Bananas are technically berries; strawberries aren't."
+    ],
+    [
+     "C",
+     "Peanuts aren't nuts. They're legumes."
+    ]
+   ],
+   "a": 0,
+   "r": "The lie: A. Vitamin A matters for eyesight, but carrots don't give you night vision. That story was wartime spin.",
+   "sec": "Spot the lie",
+   "k": "two-tr-6"
+  },
+  {
+   "t": "trivia",
+   "e": "🌌",
+   "l": "🕵️ Spot the lie",
+   "q": "Space",
+   "o": [
+    [
+     "A",
+     "A day on Venus is longer than its year."
+    ],
+    [
+     "B",
+     "There are more trees on Earth than stars in the Milky Way."
+    ],
+    [
+     "C",
+     "The Great Wall of China is visible from the Moon."
+    ]
+   ],
+   "a": 2,
+   "r": "The lie: C. From the Moon you can't make out the Wall, or any single human structure.",
+   "sec": "Spot the lie",
+   "k": "two-tr-7",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "❤️",
+   "l": "🕵️ Spot the lie",
+   "q": "Heart and blood",
+   "o": [
+    [
+     "A",
+     "Your heart beats about 100,000 times a day."
+    ],
+    [
+     "B",
+     "Fingernails keep growing after you die."
+    ],
+    [
+     "C",
+     "Blood is roughly 7% of your body weight."
+    ]
+   ],
+   "a": 1,
+   "r": "The lie: B. The skin dries and pulls back, so nails only look longer.",
+   "sec": "Spot the lie",
+   "k": "two-tr-8"
+  },
+  {
+   "t": "trivia",
+   "e": "📖",
+   "l": "🕵️ Spot the lie",
+   "q": "Words",
+   "o": [
+    [
+     "A",
+     "“Nurse” traces back to a Latin word meaning to nourish."
+    ],
+    [
+     "B",
+     "“Code blue” got its name because blue is the calmest alarm color."
+    ],
+    [
+     "C",
+     "The Rx symbol is read as Latin “recipe”: take."
+    ]
+   ],
+   "a": 1,
+   "r": "The lie: B. We made that one up. Code names vary by hospital and history.",
+   "sec": "Spot the lie",
+   "k": "two-tr-9"
+  },
+  {
+   "t": "prompt",
+   "e": "🎤",
+   "q": "…you think you can catch the facilitator's two truths and a lie.",
+   "z": "Facilitator: tell them three things about you. Room: shout which one is the lie.",
+   "sec": "Your turn",
+   "m": "Facilitator's turn",
+   "k": "two-tr-10",
+   "short": true
+  },
+  {
+   "t": "title",
+   "e": "🏁",
+   "h": "Case closed.",
+   "s": "Healthy skepticism: also a clinical skill.",
+   "sec": "Wrap",
+   "m": "Back to the session",
+   "k": "two-tr-11",
+   "short": true
+  }
+ ]
+}

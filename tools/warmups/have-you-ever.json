@@ -1,0 +1,158 @@
+{
+ "id": "have-you-ever",
+ "title": "Have You Ever… (Shift Edition)",
+ "kick": "✋ Crowd Work · Have You Ever",
+ "datePill": "Shift edition",
+ "foot": "",
+ "theme": {
+  "bg": "#4a1e08",
+  "grad": "linear-gradient(160deg,#260e03,#4a1e08 55%,#7a3a10)",
+  "glow": "rgba(255,179,107,.26)",
+  "acc": "#ffb36b",
+  "ink": "#260e03",
+  "top1": "rgba(255,179,107,.16)",
+  "bad": "rgba(255,80,80,.16)"
+ },
+ "meta": {
+  "cat": "handsup",
+  "needsPhones": false,
+  "refreshed": "2026-12-14",
+  "evergreen": true,
+  "howTo": "Hands up for each one. Count roughly out loud (\"that's half the room!\"), reveal the zinger, move on. No phones needed until the last vote.",
+  "blurb": "Lunch standing up, the badge walk of shame, the phantom alarm. Hands up, no judgment."
+ },
+ "slides": [
+  {
+   "t": "title",
+   "e": "✋",
+   "h": "Have You Ever…",
+   "s": "Shift edition. Hands up, no judgment, no names.",
+   "sec": "Start",
+   "m": "Welcome",
+   "k": "have-y-0",
+   "short": true
+  },
+  {
+   "t": "prompt",
+   "e": "🥪",
+   "q": "…eaten lunch standing up?",
+   "z": "Bonus points if it was at the nurses' station.",
+   "sec": "Hands up",
+   "k": "have-y-1",
+   "short": true
+  },
+  {
+   "t": "prompt",
+   "e": "🖊️",
+   "q": "…found a pen in your pocket from three jobs ago?",
+   "z": "It still works. It always still works.",
+   "sec": "Hands up",
+   "k": "have-y-2"
+  },
+  {
+   "t": "prompt",
+   "e": "🪪",
+   "q": "…forgotten your badge and done the walk to security?",
+   "z": "The security desk knows your face. That's fine.",
+   "sec": "Hands up",
+   "k": "have-y-3",
+   "short": true
+  },
+  {
+   "t": "prompt",
+   "e": "🚪",
+   "q": "…walked into a room and forgotten why you went in?",
+   "z": "Walk back out. It comes back in the doorway. Science.",
+   "sec": "Hands up",
+   "k": "have-y-4",
+   "short": true
+  },
+  {
+   "t": "prompt",
+   "e": "🔔",
+   "q": "…heard an alarm at home that wasn't there?",
+   "z": "Your microwave is not a pump. Breathe.",
+   "sec": "Hands up",
+   "k": "have-y-5"
+  },
+  {
+   "t": "prompt",
+   "e": "⏰",
+   "q": "…set four alarms to wake up for one shift?",
+   "z": "Five if it's the first shift of the stretch.",
+   "sec": "Hands up",
+   "k": "have-y-6"
+  },
+  {
+   "t": "prompt",
+   "e": "☕",
+   "q": "…had a coffee go cold before the first sip?",
+   "z": "Microwave, forget, repeat. It's a cycle.",
+   "sec": "Hands up",
+   "k": "have-y-7",
+   "short": true
+  },
+  {
+   "t": "prompt",
+   "e": "📞",
+   "q": "…answered your personal phone with your work greeting?",
+   "z": "Your mom loved being told the unit name.",
+   "sec": "Hands up",
+   "k": "have-y-8"
+  },
+  {
+   "t": "prompt",
+   "e": "🅿️",
+   "q": "…forgotten where you parked and walked the whole garage?",
+   "z": "Take a photo of the level sign. Trust us.",
+   "sec": "Hands up",
+   "k": "have-y-9",
+   "short": true
+  },
+  {
+   "t": "prompt",
+   "e": "🧤",
+   "q": "…blown up a glove into a balloon?",
+   "z": "Every pediatric patient's favorite nurse.",
+   "sec": "Hands up",
+   "k": "have-y-10"
+  },
+  {
+   "t": "prompt",
+   "e": "👕",
+   "q": "…worn your scrubs inside out for a whole shift?",
+   "z": "Nobody told you. Nobody ever tells you.",
+   "sec": "Hands up",
+   "k": "have-y-11"
+  },
+  {
+   "t": "poll",
+   "e": "🏆",
+   "q": "Which one was MOST you?",
+   "o": [
+    [
+     "🥪",
+     "Lunch standing up"
+    ],
+    [
+     "🚪",
+     "Forgot why I walked in"
+    ],
+    [
+     "☕",
+     "Cold coffee"
+    ],
+    [
+     "🅿️",
+     "Lost in the garage"
+    ]
+   ],
+   "z": "You're among friends. Clearly.",
+   "sec": "Wrap",
+   "v": true,
+   "m": "Most you",
+   "k": "have-y-12",
+   "short": true
+  }
+ ]
+}

@@ -152,7 +152,7 @@ with sync_playwright() as p:
     if pg.get_attribute('[data-room="glycemic"]', 'aria-pressed') != 'true': bad('hub forgot the room choice')
     if 'Ran today' not in pg.inner_text('.card[data-id="movies-in-theaters"]'): bad('Ran today tag missing')
     # stale marker: fake a date 70 days ago
-    pg.evaluate("""() => { window.CATALOG[0].refreshed = new Date(Date.now()-70*864e5).toISOString().slice(0,10); }""")
+    pg.evaluate("""() => { window.CATALOG.filter(w => !w.evergreen)[0].refreshed = new Date(Date.now()-70*864e5).toISOString().slice(0,10); }""")
     pg.click('[data-cat="popculture"]'); pg.wait_for_timeout(100)
     if 'Stale' not in pg.inner_text('#cards'): bad('stale (>60 days) marker missing')
     ctx.close(); ok('hub: default, linked warning, filters, run hash, memory, stale marker')
