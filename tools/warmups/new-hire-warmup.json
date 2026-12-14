@@ -15,7 +15,6 @@
  },
  "meta": {
   "cat": "icebreaker",
-  "mins": 5,
   "needsPhones": false,
   "refreshed": "2026-12-02",
   "evergreen": true,
@@ -30,7 +29,8 @@
    "s": "Phones out — scan the code and let’s see who’s in the room.",
    "sec": "Start",
    "m": "Welcome",
-   "k": "0"
+   "k": "0",
+   "short": true
   },
   {
    "t": "score",
@@ -39,7 +39,8 @@
    "s": "Choose a squad on your phone — points start at the first review round.",
    "sec": "Warm-up",
    "m": "Pick your team",
-   "k": "1"
+   "k": "1",
+   "short": true
   },
   {
    "t": "poll",
@@ -74,7 +75,8 @@
    "z": "If you followed someone confident: plot twist — they were also lost.",
    "sec": "Warm-up",
    "v": true,
-   "k": "2"
+   "k": "2",
+   "short": true
   },
   {
    "t": "poll",
@@ -109,7 +111,8 @@
    "z": "Grandma still thinks everyone here is a doctor. Let her have this.",
    "sec": "Warm-up",
    "v": true,
-   "k": "3"
+   "k": "3",
+   "short": true
   },
   {
    "t": "poll",
@@ -144,7 +147,8 @@
    "z": "Golden retrievers: your charge nurse already loves you. Bears: we’ll wait.",
    "sec": "Warm-up",
    "v": true,
-   "k": "4"
+   "k": "4",
+   "short": true
   },
   {
    "t": "poll",
@@ -307,7 +311,8 @@
    "z": "If you don’t know: never, EVER say “quiet.” …Oh no. I just said it.",
    "sec": "Warm-up",
    "v": true,
-   "k": "9"
+   "k": "9",
+   "short": true
   },
   {
    "t": "poll",
@@ -347,7 +352,8 @@
    "s": "Phones stay out — they’ll wake up again for the review rounds.",
    "sec": "Warm-up",
    "m": "Back to the presentation",
-   "k": "11"
+   "k": "11",
+   "short": true
   }
  ]
 }

@@ -94,25 +94,28 @@ h1{font-family:var(--h);font-weight:800;color:var(--ink);font-size:40px;line-hei
     </section>
 
     <section class="step" aria-labelledby="s2">
-      <div class="slab" id="s2">2 · Category<small>Filter by kind, time and phones.</small></div>
+      <div class="slab" id="s2">2 · Time you have<small>Every warm-up comes in both lengths.</small></div>
+      <div class="chips" role="group" aria-label="Time you have">
+        <button class="chip" data-len="5" aria-pressed="false">5 min</button>
+        <button class="chip" data-len="10" aria-pressed="true">10 min</button>
+      </div>
+    </section>
+
+    <section class="step" aria-labelledby="s3">
+      <div class="slab" id="s3">3 · Category<small>Filter by kind and phones.</small></div>
       <div>
         <div class="chips" id="cats" role="group" aria-label="Category"></div>
-        <div class="chips" style="margin-top:10px" role="group" aria-label="Time and phones">
-          <button class="chip" data-mins="0" aria-pressed="true">Any length</button>
-          <button class="chip" data-mins="2" aria-pressed="false">2 min</button>
-          <button class="chip" data-mins="5" aria-pressed="false">5 min</button>
-          <button class="chip" data-mins="10" aria-pressed="false">10 min</button>
-          <span class="sep" aria-hidden="true"></span>
+        <div class="chips" style="margin-top:10px" role="group" aria-label="Phones">
           <button class="chip" id="noPhones" aria-pressed="false">No phones in this room</button>
         </div>
       </div>
     </section>
 
-    <section class="step" aria-labelledby="s3">
-      <div class="slab" id="s3">3 · Run<small>Run opens it here. Copy link for a Genially embed.</small></div>
+    <section class="step" aria-labelledby="s4">
+      <div class="slab" id="s4">4 · Run<small>Run opens it here. Copy link for a Genially embed.</small></div>
       <div>
         <div class="cards" id="cards"></div>
-        <div class="filler"><button class="btn ghost" id="filler">⏱ 5 minutes to kill</button><span>Picks a warm-up you haven't run today that fits 5 minutes.</span></div>
+        <div class="filler"><button class="btn ghost" id="filler">⏱ 5 minutes to kill</button><span>Runs the 5-minute cut of a warm-up you haven't run today.</span></div>
       </div>
     </section>
     <div class="foot">Keck Medicine of USC · Crowd work · votes are anonymous, results are room-level only</div>
@@ -120,28 +123,29 @@ h1{font-family:var(--h);font-weight:800;color:var(--ink);font-size:40px;line-hei
 </div>
 <div class="toast" id="toast" role="status"></div>
 <script>
-window.CATALOG = /*CATALOG*/[{"id": "hottest-music-hit", "file": "hottest-music-hit.html", "title": "Music — Hits & the Questionable", "kick": "🎧 Crowd Work · On Repeat", "blurb": "The Hot 100 and the questionable: polls and guess the artist.", "cat": "popculture", "mins": 10, "needsPhones": false, "refreshed": "2026-12-02", "evergreen": false, "howTo": "Press P for the QR. Polls: read it, about 20 s, Space to reveal. No lyrics on screen, titles only. Fine with hands if phones are slow.", "acc": "#d7b4ff", "bg": "#2a1060", "slides": 14}, {"id": "movies-in-theaters", "file": "movies-in-theaters.html", "title": "Movies — Hits & Flops", "kick": "🎬 Crowd Work · At the Movies", "blurb": "Thanksgiving box office: polls, emoji decode, hits and flops.", "cat": "popculture", "mins": 10, "needsPhones": false, "refreshed": "2026-12-02", "evergreen": false, "howTo": "Press P for the QR. Polls: read it, about 20 s, Space to reveal. Emoji rounds: let them shout before you reveal. Skip to the Hits list if time is short.", "acc": "#ffcc4d", "bg": "#2b0f2e", "slides": 14}, {"id": "new-hire-warmup", "file": "new-hire-warmup.html", "title": "New hires: getting to know you", "kick": "✋ Crowd Work · New Hires", "blurb": "Parking, snacks, shift energy, the Q word. Getting to know a new-hire room.", "cat": "icebreaker", "mins": 5, "needsPhones": false, "refreshed": "2026-12-02", "evergreen": true, "howTo": "For a new-hire room. Press P first so phones can join while people settle. Polls: about 20 s each. The team pick only counts when linked to PCO day 1.", "acc": "#ffcc4d", "bg": "#5c1420", "slides": 12}, {"id": "trending-tv-series", "file": "trending-tv-series.html", "title": "TV — Hits & Guilty Pleasures", "kick": "📺 Crowd Work · Binge Watch", "blurb": "What everyone is streaming: polls, guess the show, guilty pleasures.", "cat": "popculture", "mins": 10, "needsPhones": false, "refreshed": "2026-12-02", "evergreen": false, "howTo": "Press P for the QR. Polls: read it, about 20 s, Space to reveal. Rows on the lists reveal one at a time. Fine with hands if phones are slow.", "acc": "#7fe3ff", "bg": "#0b2c45", "slides": 14}]/*END*/;
+window.CATALOG = /*CATALOG*/[{"id": "hottest-music-hit", "file": "hottest-music-hit.html", "title": "Music — Hits & the Questionable", "kick": "🎧 Crowd Work · On Repeat", "blurb": "The Hot 100 and the questionable: polls and guess the artist.", "cat": "popculture", "short": 7, "needsPhones": false, "refreshed": "2026-12-02", "evergreen": false, "howTo": "Press P for the QR. Polls: read it, about 20 s, Space to reveal. No lyrics on screen, titles only. Fine with hands if phones are slow.", "acc": "#d7b4ff", "bg": "#2a1060", "slides": 14}, {"id": "movies-in-theaters", "file": "movies-in-theaters.html", "title": "Movies — Hits & Flops", "kick": "🎬 Crowd Work · At the Movies", "blurb": "Thanksgiving box office: polls, emoji decode, hits and flops.", "cat": "popculture", "short": 7, "needsPhones": false, "refreshed": "2026-12-02", "evergreen": false, "howTo": "Press P for the QR. Polls: read it, about 20 s, Space to reveal. Emoji rounds: let them shout before you reveal. Skip to the Hits list if time is short.", "acc": "#ffcc4d", "bg": "#2b0f2e", "slides": 14}, {"id": "new-hire-warmup", "file": "new-hire-warmup.html", "title": "New hires: getting to know you", "kick": "✋ Crowd Work · New Hires", "blurb": "Parking, snacks, shift energy, the Q word. Getting to know a new-hire room.", "cat": "icebreaker", "short": 7, "needsPhones": false, "refreshed": "2026-12-02", "evergreen": true, "howTo": "For a new-hire room. Press P first so phones can join while people settle. Polls: about 20 s each. The team pick only counts when linked to PCO day 1.", "acc": "#ffcc4d", "bg": "#5c1420", "slides": 12}, {"id": "trending-tv-series", "file": "trending-tv-series.html", "title": "TV — Hits & Guilty Pleasures", "kick": "📺 Crowd Work · Binge Watch", "blurb": "What everyone is streaming: polls, guess the show, guilty pleasures.", "cat": "popculture", "short": 7, "needsPhones": false, "refreshed": "2026-12-02", "evergreen": false, "howTo": "Press P for the QR. Polls: read it, about 20 s, Space to reveal. Rows on the lists reveal one at a time. Fine with hands if phones are slow.", "acc": "#7fe3ff", "bg": "#0b2c45", "slides": 14}]/*END*/;
 (function () {
   var CATS = [['all', 'All'], ['popculture', 'Pop culture'], ['icebreaker', 'Icebreakers'], ['handsup', 'Hands-up humor'], ['trivia', 'Quick trivia'], ['teambattle', 'Team battle'], ['bridge', 'Bridge']];
   var EMPTY = { bridge: 'Nothing here yet. Bridge warm-ups get written when a session needs one: fun on the way in, the session topic on the way out.' };
   var ROOMS = { none: 'standalone room', pco: 'PCO day 1 room, teams on', glycemic: 'NO1 glycemic room', pac: 'PA catheter primer room' };
   var W = window.CATALOG, $ = function (s) { return document.querySelector(s); }, $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
   var BASE = location.href.replace(/[?#].*$/, '').replace(/[^/]*$/, '');
-  var st = { room: 'none', cat: 'all', mins: 0, noPhones: false };
+  var st = { room: 'none', cat: 'all', len: 10, noPhones: false };
   function store(k, v) { try { v === undefined ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function read(k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } }
   /* The room choice is remembered for 12 hours, so yesterday's session never sticks. */
   var saved = read('cwhub_room'); if (saved && Date.now() - saved.at < 12 * 3600e3 && ROOMS[saved.room]) st.room = saved.room;
+  var savedLen = read('cwhub_len'); if (savedLen && Date.now() - savedLen.at < 12 * 3600e3 && (savedLen.len === 5 || savedLen.len === 10)) st.len = savedLen.len;
   var today = new Date().toISOString().slice(0, 10), played = read('cwhub_played') || {}; if (played.day !== today) played = { day: today, ids: [] };
 
-  function hash() { return '#room=' + st.room; }
+  function hash() { return '#room=' + st.room + (st.len === 5 ? '&len=5' : ''); }
   function url(w) { return BASE + w.file + hash(); }
   function ageDays(d) { return Math.floor((Date.now() - new Date(d + 'T12:00:00').getTime()) / 864e5); }
   function fmt(d) { return new Date(d + 'T12:00:00').toLocaleDateString(undefined, { month: 'short', day: 'numeric' }); }
   function toast(t) { var e = $('#toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(function () { e.classList.remove('on'); }, 2600); }
   function visible() {
     return W.filter(function (w) {
-      return (st.cat === 'all' || w.cat === st.cat) && (!st.mins || w.mins === st.mins) && (!st.noPhones || !w.needsPhones);
+      return (st.cat === 'all' || w.cat === st.cat) && (!st.noPhones || !w.needsPhones);
     });
   }
 
@@ -164,10 +168,10 @@ window.CATALOG = /*CATALOG*/[{"id": "hottest-music-hit", "file": "hottest-music-
   function card(w) {
     var age = ageDays(w.refreshed), stale = !w.evergreen && age > 60, label = CATS.filter(function (c) { return c[0] === w.cat; })[0][1];
     return '<article class="card" data-id="' + w.id + '">' +
-      '<div class="ceyebrow">' + label + ' · ' + w.mins + ' min</div>' +
+      '<div class="ceyebrow">' + label + ' · ' + st.len + ' min</div>' +
       '<div class="ctitle">' + w.title + '</div>' +
       '<div class="cblurb">' + w.blurb + '</div>' +
-      '<div class="tags"><span class="tag">⏱ ' + w.mins + ' min</span>' +
+      '<div class="tags"><span class="tag">⏱ ' + st.len + ' min · ' + (st.len === 5 ? w.short : w.slides) + ' slides</span>' +
       (w.needsPhones ? '<span class="tag">📱 Needs phones</span>' : '<span class="tag good">✋ Works with hands</span>') +
       (w.evergreen ? '<span class="tag">Evergreen</span>' : '<span class="tag' + (stale ? ' cau' : '') + '">' + (stale ? 'Stale · refreshed ' + age + ' days ago' : 'Refreshed ' + fmt(w.refreshed)) + '</span>') +
       (played.ids.indexOf(w.id) >= 0 ? '<span class="tag">Ran today</span>' : '') + '</div>' +
@@ -200,16 +204,18 @@ window.CATALOG = /*CATALOG*/[{"id": "hottest-music-hit", "file": "hottest-music-
     if (!open && st.room !== 'none') { st.room = 'none'; store('cwhub_room', { room: 'none', at: Date.now() }); }
     paintRoom();
   };
-  $$('[data-mins]').forEach(function (b) { b.onclick = function () { st.mins = +b.dataset.mins; $$('[data-mins]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); paintCards(); }; });
+  function paintLen() { $$('[data-len]').forEach(function (x) { x.setAttribute('aria-pressed', String(+x.dataset.len === st.len)); }); }
+  $$('[data-len]').forEach(function (b) { b.onclick = function () { st.len = +b.dataset.len; store('cwhub_len', { len: st.len, at: Date.now() }); paintLen(); paintCards(); }; });
   $('#noPhones').onclick = function () { st.noPhones = !st.noPhones; this.setAttribute('aria-pressed', String(st.noPhones)); paintCards(); };
   $('#filler').onclick = function () {
-    var fit = W.filter(function (w) { return w.mins <= 5 && (!st.noPhones || !w.needsPhones); });
+    st.len = 5; paintLen();
+    var fit = W.filter(function (w) { return !st.noPhones || !w.needsPhones; });
     var fresh = fit.filter(function (w) { return played.ids.indexOf(w.id) < 0; });
     var pool = fresh.length ? fresh : fit;
     if (!pool.length) { toast('Nothing fits 5 minutes yet.'); return; }
     run(pool[Math.floor(Math.random() * pool.length)]);
   };
-  paintRoom(); paintCats(); paintCards();
+  paintRoom(); paintLen(); paintCats(); paintCards();
 })();
 </script>
 </body>

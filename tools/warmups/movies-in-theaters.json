@@ -15,7 +15,6 @@
  },
  "meta": {
   "cat": "popculture",
-  "mins": 10,
   "needsPhones": false,
   "refreshed": "2026-12-02",
   "evergreen": false,
@@ -30,7 +29,8 @@
    "s": "Thanksgiving weekend box office · hands up, popcorn down",
    "sec": "Start",
    "m": "Intro",
-   "k": "0"
+   "k": "0",
+   "short": true
   },
   {
    "t": "poll",
@@ -61,7 +61,8 @@
    "z": "Couch people: your popcorn is cheaper and your seat reclines. We see the appeal.",
    "sec": "Warm-up",
    "v": true,
-   "k": "1"
+   "k": "1",
+   "short": true
   },
   {
    "t": "poll",
@@ -88,7 +89,8 @@
    "z": "That’s not sleeping. That’s a $22 nap with a soundtrack.",
    "sec": "Warm-up",
    "v": true,
-   "k": "2"
+   "k": "2",
+   "short": true
   },
   {
    "t": "poll",
@@ -169,7 +171,8 @@
    "a": 2,
    "r": "Hunger Games: Sunrise on the Reaping — $83.5M over 5 days, its 2nd weekend on top.",
    "sec": "Guess",
-   "k": "5"
+   "k": "5",
+   "short": true
   },
   {
    "t": "trivia",
@@ -198,7 +201,8 @@
    "sec": "Emoji Decode",
    "l": "🔤 Emoji Decode",
    "big": true,
-   "k": "6"
+   "k": "6",
+   "short": true
   },
   {
    "t": "trivia",
@@ -317,7 +321,8 @@
    "z": "The whole holiday weekend made about $223M — roughly 23% below last year.",
    "sec": "Hits",
    "m": "The Hits · Thanksgiving 5-day",
-   "k": "10"
+   "k": "10",
+   "short": true
   },
   {
    "t": "list",
@@ -379,7 +384,8 @@
    "z": "Pitch your pick to the room in 10 words or less. Go.",
    "sec": "Wrap",
    "v": true,
-   "k": "13"
+   "k": "13",
+   "short": true
   }
  ]
 }

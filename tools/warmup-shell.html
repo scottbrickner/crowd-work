@@ -148,6 +148,9 @@ html,body{margin:0;height:100%;overflow:hidden;background:{{BG}}}
   if(HASPARTS&&!PART)PART=ALL[0].part;
   var S=(!HASPARTS||PART==='all')?ALL:ALL.filter(function(s){return s.part===PART});
   if(!S.length){S=ALL;PART='all'}
+  /* #len=5 plays the 5-minute cut (slides marked short); anything else plays the full 10-minute version. */
+  var LEN=/(^|[#&])len=5(&|$)/.test(location.hash)?5:10;
+  if(LEN===5){var cut=S.filter(function(s){return s.short});if(cut.length)S=cut;else LEN=10}
   D.part=PART;
   var $=function(s){return document.querySelector(s)};
   var card=$('.card'),menu=$('.menu'),mgrid=$('.mgrid');
@@ -230,7 +233,7 @@ html,body{margin:0;height:100%;overflow:hidden;background:{{BG}}}
   }
   function notesHTML(){
     var s=S[i],n=noteFor(s),m=D.meta||{},info=window.CWLIVE&&CWLIVE.info?CWLIVE.info():null;
-    return (m.howTo?'<div><div class="nlab">How to run</div>'+m.howTo+'</div>':'')+
+    return '<div><div class="nlab">'+LEN+'-minute version</div>'+(m.howTo||'')+'</div>'+
       '<div><div class="nlab">Slide '+(i+1)+' of '+S.length+'</div>'+n.say+'</div>'+
       (n.ans?'<div class="nans"><button class="btn nshow">Show answer (N)</button><div class="a"><div class="nlab">Answer</div>'+n.ans+'</div></div>':'')+
       (info?'<div class="nroom">Room: '+info.room+(info.teams?' · teams on':' · no teams')+(info.code?' · code '+info.code:' · press P to open')+'</div>':'');

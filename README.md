@@ -31,7 +31,7 @@ Hub: `https://scottbrickner.github.io/crowd-work/`
 | pco | the original PCO room (`cw_host`) | on |
 | glycemic, pac, or any name | that session's room (`cw_host_<name>`) | off |
 
-`teams=on` / `teams=off` overrides the teams column. Parts still work: `#warmup&room=pco`.
+`teams=on` / `teams=off` overrides the teams column. `len=5` plays the 5-minute cut. Parts still work: `#warmup&room=pco`.
 
 ## Decks in another repo
 
@@ -49,21 +49,21 @@ Bump `?v=` (and `LIVE_V` in `tools/make_warmup.py`) on every `live.js` change.
 
 1. Copy a file in `tools/warmups/` and edit the JSON: slides, `theme`, and `meta`. The `meta` fields are:
    - `cat`: popculture, icebreaker, handsup, trivia, teambattle or bridge
-   - `mins`: 2, 5 or 10
    - `needsPhones`
    - `refreshed`: YYYY-MM-DD
    - `evergreen`
    - `howTo`: one line
    - `blurb`
 2. Run `python3 tools/make_warmup.py`. This rebuilds every warm-up and the hub's catalog. **Never hand-edit the generated `.html` files**; edit the JSON or `tools/warmup-shell.html`.
-3. Optionally add a facilitator line to any slide with `"n": "…"`. Otherwise the notes use a default for the slide type.
-4. Pop-culture cards turn amber on the hub 60 days after `refreshed`.
+3. Mark the 5-minute cut: add `"short": true` to 5–8 slides, always including the first. The 10-minute version plays every slide (at least 10). The hub's *Time you have* step, or `&len=5` in a link, picks the cut.
+4. Optionally add a facilitator line to any slide with `"n": "…"`. Otherwise the notes use a default for the slide type.
+5. Pop-culture cards turn amber on the hub 60 days after `refreshed`.
 
 ### Publish checklist (for submitted warm-ups)
 
 - [ ] Passes the "could this exclude anyone?" test: age, culture, language, shift and role
 - [ ] Titles and facts only: no lyrics, posters, stills or copyrighted images
-- [ ] The `mins` tag is honest (time it out loud)
+- [ ] Both cuts are honest: read the 5-minute and 10-minute versions out loud with a timer
 - [ ] Works with hands up when phones are slow (`needsPhones: false`), or the tag says otherwise
 - [ ] Results are room-level only; no call-outs of a person or team
 - [ ] Mock data only; no patient identifiers

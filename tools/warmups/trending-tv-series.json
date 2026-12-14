@@ -15,7 +15,6 @@
  },
  "meta": {
   "cat": "popculture",
-  "mins": 10,
   "needsPhones": false,
   "refreshed": "2026-12-02",
   "evergreen": false,
@@ -30,7 +29,8 @@
    "s": "What the room is watching (and won’t admit to)",
    "sec": "Start",
    "m": "Intro",
-   "k": "0"
+   "k": "0",
+   "short": true
   },
   {
    "t": "poll",
@@ -57,7 +57,8 @@
    "z": "Night shift: “one more episode” is just your lunch break.",
    "sec": "Warm-up",
    "v": true,
-   "k": "1"
+   "k": "1",
+   "short": true
   },
   {
    "t": "poll",
@@ -119,7 +120,8 @@
    "z": "TV codes: three compressions, one dramatic shock, and everybody’s fine. Sure.",
    "sec": "Warm-up",
    "v": true,
-   "k": "3"
+   "k": "3",
+   "short": true
   },
   {
    "t": "poll",
@@ -177,7 +179,8 @@
    "a": 1,
    "r": "The Trials of Karen Read — 13M views, more than double the #2 show.",
    "sec": "Guess",
-   "k": "5"
+   "k": "5",
+   "short": true
   },
   {
    "t": "trivia",
@@ -206,7 +209,8 @@
    "sec": "Emoji Decode",
    "l": "🔤 Emoji Decode",
    "big": true,
-   "k": "6"
+   "k": "6",
+   "short": true
   },
   {
    "t": "trivia",
@@ -329,7 +333,8 @@
    "z": "Netflix’s #1 title overall? An animated movie called Steps — 20.5M views.",
    "sec": "Hits",
    "m": "The Hits · Netflix, Nov 23–29",
-   "k": "10"
+   "k": "10",
+   "short": true
   },
   {
    "t": "list",
@@ -400,7 +405,8 @@
    "z": "Pitch it in one sentence. Spoilers = charting the rest of the shift.",
    "sec": "Wrap",
    "v": true,
-   "k": "13"
+   "k": "13",
+   "short": true
   }
  ]
 }

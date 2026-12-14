@@ -15,7 +15,6 @@
  },
  "meta": {
   "cat": "popculture",
-  "mins": 10,
   "needsPhones": false,
   "refreshed": "2026-12-02",
   "evergreen": false,
@@ -30,7 +29,8 @@
    "s": "What’s stuck in everyone’s head",
    "sec": "Start",
    "m": "Intro",
-   "k": "0"
+   "k": "0",
+   "short": true
   },
   {
    "t": "poll",
@@ -61,7 +61,8 @@
    "z": "On purpose? Mariah thanks you for your service.",
    "sec": "Warm-up",
    "v": true,
-   "k": "1"
+   "k": "1",
+   "short": true
   },
   {
    "t": "poll",
@@ -127,7 +128,8 @@
    "z": "Silence people: respect. Screaming people: also respect.",
    "sec": "Warm-up",
    "v": true,
-   "k": "3"
+   "k": "3",
+   "short": true
   },
   {
    "t": "poll",
@@ -185,7 +187,8 @@
    "a": 2,
    "r": "“Choosin’ Texas” by Ella Langley — 30 weeks at #1, a Hot 100 record. Also Billboard’s #1 song of 2026.",
    "sec": "Guess",
-   "k": "5"
+   "k": "5",
+   "short": true
   },
   {
    "t": "trivia",
@@ -214,7 +217,8 @@
    "sec": "Emoji Decode",
    "l": "🔤 Emoji Decode",
    "big": true,
-   "k": "6"
+   "k": "6",
+   "short": true
   },
   {
    "t": "trivia",
@@ -337,7 +341,8 @@
    "z": "6 of the top 10 are Christmas songs. Two came out in the 1950s.",
    "sec": "Hits",
    "m": "The Hot 100 · Chart dated Dec 5",
-   "k": "10"
+   "k": "10",
+   "short": true
   },
   {
    "t": "list",
@@ -408,7 +413,8 @@
    "z": "We’re building a unit playlist. Shout out your real answer.",
    "sec": "Wrap",
    "v": true,
-   "k": "13"
+   "k": "13",
+   "short": true
   }
  ]
 }
