@@ -1,0 +1,389 @@
+{
+ "id": "medical-history-oddities",
+ "title": "Medical History Oddities",
+ "kick": "📜 Crowd Work · Medical History Oddities",
+ "datePill": "History or mystery?",
+ "foot": "",
+ "theme": {
+  "bg": "#2e2410",
+  "grad": "linear-gradient(160deg,#171106,#2e2410 55%,#4d3c18)",
+  "glow": "rgba(232,194,122,.26)",
+  "acc": "#e8c27a",
+  "ink": "#171106",
+  "top1": "rgba(232,194,122,.16)",
+  "bad": "rgba(255,80,80,.16)"
+ },
+ "meta": {
+  "cat": "trivia",
+  "needsPhones": false,
+  "refreshed": "2026-12-14",
+  "evergreen": true,
+  "howTo": "Phones vote A–D (teams score when on), or hands for each letter. Reveal, read the one-liner. The final vote is room-level fun, not a debate.",
+  "blurb": "Stethoscopes, ether, penicillin, the first defibrillation, and leeches (still FDA-cleared)."
+ },
+ "slides": [
+  {
+   "t": "title",
+   "e": "📜",
+   "h": "Medical History Oddities",
+   "s": "How we got from leeches to… well, still leeches. Read on.",
+   "sec": "Start",
+   "m": "Welcome",
+   "k": "medica-0",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🩺",
+   "l": "📜 History or mystery?",
+   "q": "When was the stethoscope invented?",
+   "o": [
+    [
+     "A",
+     "1716"
+    ],
+    [
+     "B",
+     "1816"
+    ],
+    [
+     "C",
+     "1896"
+    ],
+    [
+     "D",
+     "1926"
+    ]
+   ],
+   "a": 1,
+   "r": "1816. René Laennec rolled up a sheet of paper to listen to a patient's chest.",
+   "sec": "History",
+   "k": "medica-1",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "👂",
+   "l": "📜 History or mystery?",
+   "q": "Before the stethoscope, how did doctors listen to the heart?",
+   "o": [
+    [
+     "A",
+     "A metal funnel"
+    ],
+    [
+     "B",
+     "An ear right on the chest"
+    ],
+    [
+     "C",
+     "A hollow reed"
+    ],
+    [
+     "D",
+     "They didn't"
+    ]
+   ],
+   "a": 1,
+   "r": "Ear straight on the chest. Laennec found that awkward, which is how we got the stethoscope.",
+   "sec": "History",
+   "k": "medica-2"
+  },
+  {
+   "t": "trivia",
+   "e": "😴",
+   "l": "📜 History or mystery?",
+   "q": "Where was ether anesthesia first shown in public, in 1846?",
+   "o": [
+    [
+     "A",
+     "London"
+    ],
+    [
+     "B",
+     "Paris"
+    ],
+    [
+     "C",
+     "Boston"
+    ],
+    [
+     "D",
+     "Vienna"
+    ]
+   ],
+   "a": 2,
+   "r": "Boston, at Massachusetts General Hospital. The room is still called the Ether Dome.",
+   "sec": "History",
+   "k": "medica-3",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🧫",
+   "l": "📜 History or mystery?",
+   "q": "How was penicillin discovered in 1928?",
+   "o": [
+    [
+     "A",
+     "A planned experiment"
+    ],
+    [
+     "B",
+     "A moldy dish left out during a vacation"
+    ],
+    [
+     "C",
+     "A sneeze into a culture"
+    ],
+    [
+     "D",
+     "A spilled cup of tea"
+    ]
+   ],
+   "a": 1,
+   "r": "Alexander Fleming came back from holiday to find mold killing bacteria on a culture dish.",
+   "sec": "History",
+   "k": "medica-4",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "⚡",
+   "l": "📜 History or mystery?",
+   "q": "When was the first successful human defibrillation?",
+   "o": [
+    [
+     "A",
+     "1897"
+    ],
+    [
+     "B",
+     "1947"
+    ],
+    [
+     "C",
+     "1977"
+    ],
+    [
+     "D",
+     "1997"
+    ]
+   ],
+   "a": 1,
+   "r": "1947. Surgeon Claude Beck shocked a 14-year-old's heart during surgery in Cleveland. The boy recovered fully.",
+   "sec": "History",
+   "k": "medica-5",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "💉",
+   "l": "📜 History or mystery?",
+   "q": "When did a person first receive insulin?",
+   "o": [
+    [
+     "A",
+     "1822"
+    ],
+    [
+     "B",
+     "1922"
+    ],
+    [
+     "C",
+     "1952"
+    ],
+    [
+     "D",
+     "1982"
+    ]
+   ],
+   "a": 1,
+   "r": "January 1922, in Toronto: a teenager named Leonard Thompson. He lived 13 more years.",
+   "sec": "History",
+   "k": "medica-6"
+  },
+  {
+   "t": "trivia",
+   "e": "❤️",
+   "l": "📜 History or mystery?",
+   "q": "When was the first human heart transplant?",
+   "o": [
+    [
+     "A",
+     "1957"
+    ],
+    [
+     "B",
+     "1967"
+    ],
+    [
+     "C",
+     "1977"
+    ],
+    [
+     "D",
+     "1987"
+    ]
+   ],
+   "a": 1,
+   "r": "1967, in Cape Town, by surgeon Christiaan Barnard.",
+   "sec": "History",
+   "k": "medica-7"
+  },
+  {
+   "t": "trivia",
+   "e": "🚢",
+   "l": "📜 History or mystery?",
+   "q": "The word “quarantine” comes from Italian for…",
+   "o": [
+    [
+     "A",
+     "Forty"
+    ],
+    [
+     "B",
+     "Island"
+    ],
+    [
+     "C",
+     "Wait"
+    ],
+    [
+     "D",
+     "Sick"
+    ]
+   ],
+   "a": 0,
+   "r": "Forty: the number of days ships had to wait before landing during plague years.",
+   "sec": "History",
+   "k": "medica-8"
+  },
+  {
+   "t": "trivia",
+   "e": "🐄",
+   "l": "📜 History or mystery?",
+   "q": "The word “vaccine” comes from the Latin for…",
+   "o": [
+    [
+     "A",
+     "Needle"
+    ],
+    [
+     "B",
+     "Cow"
+    ],
+    [
+     "C",
+     "Shield"
+    ],
+    [
+     "D",
+     "Healing"
+    ]
+   ],
+   "a": 1,
+   "r": "Cow (vacca). Edward Jenner used cowpox to protect against smallpox.",
+   "sec": "History",
+   "k": "medica-9"
+  },
+  {
+   "t": "trivia",
+   "e": "🪱",
+   "l": "📜 History or mystery?",
+   "q": "Which old remedy did the FDA clear as a medical device in 2004?",
+   "o": [
+    [
+     "A",
+     "Bloodletting lancets"
+    ],
+    [
+     "B",
+     "Medicinal leeches"
+    ],
+    [
+     "C",
+     "Mercury pills"
+    ],
+    [
+     "D",
+     "Willow-bark tea"
+    ]
+   ],
+   "a": 1,
+   "r": "Leeches, for skin grafts and reattachment surgery. Maggots got the nod that year too.",
+   "sec": "History",
+   "k": "medica-10"
+  },
+  {
+   "t": "list",
+   "e": "🕰️",
+   "h": "Timeline",
+   "rows": [
+    [
+     "🩺 Stethoscope",
+     "1816"
+    ],
+    [
+     "😴 Ether in public",
+     "1846"
+    ],
+    [
+     "🧫 Penicillin",
+     "1928"
+    ],
+    [
+     "⚡ First defibrillation",
+     "1947"
+    ],
+    [
+     "❤️ Heart transplant",
+     "1967"
+    ]
+   ],
+   "z": "And in 2004: leeches, officially back.",
+   "sec": "Recap",
+   "m": "Timeline",
+   "k": "medica-11",
+   "short": true
+  },
+  {
+   "t": "score",
+   "e": "🏆",
+   "h": "Team standings",
+   "s": "Teams on? Here's the board.",
+   "sec": "Score",
+   "m": "Scores",
+   "k": "medica-12"
+  },
+  {
+   "t": "poll",
+   "e": "🏥",
+   "q": "When would you LEAST want to be a patient?",
+   "o": [
+    [
+     "😴",
+     "Before anesthesia"
+    ],
+    [
+     "🧼",
+     "Before handwashing caught on"
+    ],
+    [
+     "🧫",
+     "Before antibiotics"
+    ],
+    [
+     "⚡",
+     "Before defibrillators"
+    ]
+   ],
+   "z": "Honestly? Grateful for 2026.",
+   "sec": "Wrap",
+   "v": true,
+   "k": "medica-13",
+   "short": true
+  }
+ ]
+}

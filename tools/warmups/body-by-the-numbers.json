@@ -1,0 +1,389 @@
+{
+ "id": "body-by-the-numbers",
+ "title": "Body by the Numbers",
+ "kick": "🫀 Crowd Work · Body by the Numbers",
+ "datePill": "Guess the number",
+ "foot": "Typical adult values, rounded for fun. Not clinical reference ranges.",
+ "theme": {
+  "bg": "#0a2a4a",
+  "grad": "linear-gradient(160deg,#041526,#0a2a4a 55%,#13466e)",
+  "glow": "rgba(110,201,255,.26)",
+  "acc": "#6ec9ff",
+  "ink": "#041526",
+  "top1": "rgba(110,201,255,.16)",
+  "bad": "rgba(255,80,80,.16)"
+ },
+ "meta": {
+  "cat": "trivia",
+  "needsPhones": false,
+  "refreshed": "2026-12-14",
+  "evergreen": true,
+  "howTo": "Phones vote A–D (teams score when on), or hands for each letter. Reveal and read the one-liner. Typical adult values, rounded on purpose.",
+  "blurb": "Heartbeats a day, baby bones, how fast your nerves fire. Guess the number."
+ },
+ "slides": [
+  {
+   "t": "title",
+   "e": "🫀",
+   "h": "Body by the Numbers",
+   "s": "Your body is doing a lot right now. Guess how much.",
+   "sec": "Start",
+   "m": "Welcome",
+   "k": "body-b-0",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "❤️",
+   "l": "🔢 Guess the number",
+   "q": "How many times does your heart beat in a day?",
+   "o": [
+    [
+     "A",
+     "1,000"
+    ],
+    [
+     "B",
+     "10,000"
+    ],
+    [
+     "C",
+     "About 100,000"
+    ],
+    [
+     "D",
+     "1,000,000"
+    ]
+   ],
+   "a": 2,
+   "r": "About 100,000, at a resting rate around 70 a minute.",
+   "sec": "Guess",
+   "k": "body-b-1",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🩸",
+   "l": "🔢 Guess the number",
+   "q": "How much blood does an average adult have?",
+   "o": [
+    [
+     "A",
+     "About 1 liter"
+    ],
+    [
+     "B",
+     "About 5 liters"
+    ],
+    [
+     "C",
+     "About 10 liters"
+    ],
+    [
+     "D",
+     "About 15 liters"
+    ]
+   ],
+   "a": 1,
+   "r": "About 5 liters. Roughly a big jug of water.",
+   "sec": "Guess",
+   "k": "body-b-2"
+  },
+  {
+   "t": "trivia",
+   "e": "🔴",
+   "l": "🔢 Guess the number",
+   "q": "How long does a red blood cell live?",
+   "o": [
+    [
+     "A",
+     "12 hours"
+    ],
+    [
+     "B",
+     "12 days"
+    ],
+    [
+     "C",
+     "About 120 days"
+    ],
+    [
+     "D",
+     "12 years"
+    ]
+   ],
+   "a": 2,
+   "r": "About 120 days, then the spleen retires it.",
+   "sec": "Guess",
+   "k": "body-b-3",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "⚡",
+   "l": "🔢 Guess the number",
+   "q": "How fast can your fastest nerve signals travel?",
+   "o": [
+    [
+     "A",
+     "About 3 mph"
+    ],
+    [
+     "B",
+     "About 30 mph"
+    ],
+    [
+     "C",
+     "About 270 mph"
+    ],
+    [
+     "D",
+     "About 3,000 mph"
+    ]
+   ],
+   "a": 2,
+   "r": "Up to about 120 meters a second, around 270 mph, on the thickest myelinated fibers.",
+   "sec": "Guess",
+   "k": "body-b-4",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "💧",
+   "l": "🔢 Guess the number",
+   "q": "Roughly how much of an adult's body weight is water?",
+   "o": [
+    [
+     "A",
+     "20%"
+    ],
+    [
+     "B",
+     "40%"
+    ],
+    [
+     "C",
+     "About 60%"
+    ],
+    [
+     "D",
+     "80%"
+    ]
+   ],
+   "a": 2,
+   "r": "About 60%. You're mostly a very organized puddle.",
+   "sec": "Guess",
+   "k": "body-b-5"
+  },
+  {
+   "t": "trivia",
+   "e": "👶",
+   "l": "🔢 Guess the number",
+   "q": "How many bones is a newborn born with?",
+   "o": [
+    [
+     "A",
+     "About 100"
+    ],
+    [
+     "B",
+     "206"
+    ],
+    [
+     "C",
+     "About 300"
+    ],
+    [
+     "D",
+     "About 500"
+    ]
+   ],
+   "a": 2,
+   "r": "Around 300. Many fuse as they grow, leaving 206 in adults.",
+   "sec": "Guess",
+   "k": "body-b-6",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🌬️",
+   "l": "🔢 Guess the number",
+   "q": "About how many breaths do you take in a day?",
+   "o": [
+    [
+     "A",
+     "2,000"
+    ],
+    [
+     "B",
+     "About 20,000"
+    ],
+    [
+     "C",
+     "200,000"
+    ],
+    [
+     "D",
+     "2,000,000"
+    ]
+   ],
+   "a": 1,
+   "r": "About 20,000, at 12–20 breaths a minute.",
+   "sec": "Guess",
+   "k": "body-b-7"
+  },
+  {
+   "t": "trivia",
+   "e": "🧪",
+   "l": "🔢 Guess the number",
+   "q": "Stomach acid usually sits at about what pH?",
+   "o": [
+    [
+     "A",
+     "About 2"
+    ],
+    [
+     "B",
+     "About 5"
+    ],
+    [
+     "C",
+     "About 7"
+    ],
+    [
+     "D",
+     "About 10"
+    ]
+   ],
+   "a": 0,
+   "r": "About 1.5 to 3.5. More acidic than lemon juice.",
+   "sec": "Guess",
+   "k": "body-b-8"
+  },
+  {
+   "t": "trivia",
+   "e": "💇",
+   "l": "🔢 Guess the number",
+   "q": "How much does scalp hair grow in a month?",
+   "o": [
+    [
+     "A",
+     "About 1 mm"
+    ],
+    [
+     "B",
+     "About 1 cm (half an inch)"
+    ],
+    [
+     "C",
+     "About 5 cm"
+    ],
+    [
+     "D",
+     "About 10 cm"
+    ]
+   ],
+   "a": 1,
+   "r": "About 1 cm, or half an inch, a month.",
+   "sec": "Guess",
+   "k": "body-b-9"
+  },
+  {
+   "t": "trivia",
+   "e": "👄",
+   "l": "🔢 Guess the number",
+   "q": "How much saliva do you make in a day?",
+   "o": [
+    [
+     "A",
+     "A teaspoon"
+    ],
+    [
+     "B",
+     "A cup"
+    ],
+    [
+     "C",
+     "Up to about 1.5 liters"
+    ],
+    [
+     "D",
+     "5 liters"
+    ]
+   ],
+   "a": 2,
+   "r": "Around 0.5 to 1.5 liters a day. Swallow that fact.",
+   "sec": "Guess",
+   "k": "body-b-10"
+  },
+  {
+   "t": "list",
+   "e": "📋",
+   "h": "By the numbers",
+   "rows": [
+    [
+     "❤️ Heartbeats a day",
+     "~100,000"
+    ],
+    [
+     "🩸 Blood in an adult",
+     "~5 L"
+    ],
+    [
+     "🔴 Red cell lifespan",
+     "~120 days"
+    ],
+    [
+     "⚡ Fastest nerve signal",
+     "~270 mph"
+    ],
+    [
+     "👶 Bones at birth",
+     "~300"
+    ]
+   ],
+   "z": "Your body did all of that while you played trivia.",
+   "sec": "Recap",
+   "m": "Recap",
+   "k": "body-b-11",
+   "short": true
+  },
+  {
+   "t": "score",
+   "e": "🏆",
+   "h": "Team standings",
+   "s": "Teams on? Here's the board.",
+   "sec": "Score",
+   "m": "Scores",
+   "k": "medica-12"
+  },
+  {
+   "t": "poll",
+   "e": "🤯",
+   "q": "Which number got you?",
+   "o": [
+    [
+     "❤️",
+     "100,000 heartbeats"
+    ],
+    [
+     "⚡",
+     "270 mph nerves"
+    ],
+    [
+     "👶",
+     "300 baby bones"
+    ],
+    [
+     "👄",
+     "A liter of saliva"
+    ]
+   ],
+   "z": "Use one of these at your next family dinner.",
+   "sec": "Wrap",
+   "v": true,
+   "k": "body-b-13",
+   "short": true
+  }
+ ]
+}

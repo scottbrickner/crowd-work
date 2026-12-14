@@ -1,0 +1,375 @@
+{
+ "id": "rank-the-chaos",
+ "title": "Rank the Chaos",
+ "kick": "🌪️ Crowd Work · Rank the Chaos",
+ "datePill": "Which is worse?",
+ "foot": "",
+ "theme": {
+  "bg": "#4a0f24",
+  "grad": "linear-gradient(160deg,#25050f,#4a0f24 55%,#7a1a3c)",
+  "glow": "rgba(255,138,179,.26)",
+  "acc": "#ff8ab3",
+  "ink": "#25050f",
+  "top1": "rgba(255,138,179,.16)",
+  "bad": "rgba(255,80,80,.16)"
+ },
+ "meta": {
+  "cat": "handsup",
+  "needsPhones": false,
+  "refreshed": "2026-12-14",
+  "evergreen": true,
+  "howTo": "Read the four, about 15 s to vote, reveal. With hands: point to a corner of the room per option, or hands up as you read each.",
+  "blurb": "Printer jams, stolen lunches, the reply-all storm. Vote for the worst small disaster."
+ },
+ "slides": [
+  {
+   "t": "title",
+   "e": "🌪️",
+   "h": "Rank the Chaos",
+   "s": "Small disasters. Big feelings. Vote for the worst.",
+   "sec": "Start",
+   "m": "Welcome",
+   "k": "rank-t-0",
+   "short": true
+  },
+  {
+   "t": "poll",
+   "e": "🖨️",
+   "q": "Start of shift: which is worse?",
+   "o": [
+    [
+     "🖨️",
+     "Printer jam at 0700"
+    ],
+    [
+     "🔐",
+     "Computer won't let you log in"
+    ],
+    [
+     "🅿️",
+     "Garage full"
+    ],
+    [
+     "☕",
+     "Coffee machine broken"
+    ]
+   ],
+   "z": "The coffee machine voters are not okay. Check on them.",
+   "sec": "Rank it",
+   "v": true,
+   "k": "rank-t-1",
+   "short": true
+  },
+  {
+   "t": "poll",
+   "e": "🥪",
+   "q": "Lunch break: which is worse?",
+   "o": [
+    [
+     "📟",
+     "Called back two minutes in"
+    ],
+    [
+     "🕵️",
+     "Someone ate your lunch"
+    ],
+    [
+     "⏳",
+     "Microwave line ten deep"
+    ],
+    [
+     "🏠",
+     "Lunch left on the kitchen counter"
+    ]
+   ],
+   "z": "To whoever took the labeled lunch: the room has opinions.",
+   "sec": "Rank it",
+   "v": true,
+   "k": "rank-t-2",
+   "short": true
+  },
+  {
+   "t": "poll",
+   "e": "📦",
+   "q": "Supplies: which is worse?",
+   "o": [
+    [
+     "🏃",
+     "It's in the OTHER supply room"
+    ],
+    [
+     "📅",
+     "Last one, and it's expired"
+    ],
+    [
+     "🔢",
+     "The supply room code changed overnight"
+    ],
+    [
+     "🏷️",
+     "It's in a box labeled something else"
+    ]
+   ],
+   "z": "Somewhere, a supply room is being reorganized right now. Again.",
+   "sec": "Rank it",
+   "v": true,
+   "k": "rank-t-3",
+   "short": true
+  },
+  {
+   "t": "poll",
+   "e": "🚗",
+   "q": "Commute: which is worse?",
+   "o": [
+    [
+     "🚧",
+     "Freeway closed"
+    ],
+    [
+     "🚆",
+     "Train delayed"
+    ],
+    [
+     "🌧️",
+     "First LA rain of the season"
+    ],
+    [
+     "🔋",
+     "Phone at 3%, no charger"
+    ]
+   ],
+   "z": "First rain of the season: everyone forgets how to drive. Everyone.",
+   "sec": "Rank it",
+   "v": true,
+   "k": "rank-t-4"
+  },
+  {
+   "t": "poll",
+   "e": "💻",
+   "q": "Tech: which is worse?",
+   "o": [
+    [
+     "🔑",
+     "Password expired mid-shift"
+    ],
+    [
+     "📶",
+     "Wi-Fi drops"
+    ],
+    [
+     "🔄",
+     "Auto-update the second you log in"
+    ],
+    [
+     "🎓",
+     "Mandatory module due at midnight"
+    ]
+   ],
+   "z": "The module is still due at midnight. Sorry.",
+   "sec": "Rank it",
+   "v": true,
+   "k": "rank-t-5",
+   "short": true
+  },
+  {
+   "t": "poll",
+   "e": "🛗",
+   "q": "Elevator: which is worse?",
+   "o": [
+    [
+     "🐢",
+     "Stops at every floor"
+    ],
+    [
+     "🚪",
+     "Doors close on you"
+    ],
+    [
+     "😶",
+     "Silent ride with someone important"
+    ],
+    [
+     "🔢",
+     "You pressed the wrong floor"
+    ]
+   ],
+   "z": "Silent-ride voters: just say 'busy day?' It works every time.",
+   "sec": "Rank it",
+   "v": true,
+   "k": "rank-t-6"
+  },
+  {
+   "t": "poll",
+   "e": "📧",
+   "q": "Inbox: which is worse?",
+   "o": [
+    [
+     "📣",
+     "Reply-all storm"
+    ],
+    [
+     "🗓️",
+     "A meeting that could've been an email"
+    ],
+    [
+     "🙂",
+     "'Per my last email'"
+    ],
+    [
+     "📬",
+     "Forty-seven unread after one day off"
+    ]
+   ],
+   "z": "This poll could have been an email.",
+   "sec": "Rank it",
+   "v": true,
+   "k": "rank-t-7"
+  },
+  {
+   "t": "poll",
+   "e": "⏰",
+   "q": "Morning: which is worse?",
+   "o": [
+    [
+     "🔕",
+     "Alarm didn't go off"
+    ],
+    [
+     "☕",
+     "Coffee down your scrubs"
+    ],
+    [
+     "🧺",
+     "Scrubs still wet in the dryer"
+    ],
+    [
+     "🪪",
+     "Can't find your badge"
+    ]
+   ],
+   "z": "Pro tip: the badge is in yesterday's pocket.",
+   "sec": "Rank it",
+   "v": true,
+   "k": "rank-t-8",
+   "short": true
+  },
+  {
+   "t": "poll",
+   "e": "👟",
+   "q": "Feet: which is worse?",
+   "o": [
+    [
+     "💧",
+     "Wet socks"
+    ],
+    [
+     "👟",
+     "Brand-new shoes, first shift"
+    ],
+    [
+     "🎀",
+     "Shoelace untied for twelve hours"
+    ],
+    [
+     "🔊",
+     "The squeak"
+    ]
+   ],
+   "z": "Every unit has one squeaky shoe. Every. Unit.",
+   "sec": "Rank it",
+   "v": true,
+   "k": "rank-t-9"
+  },
+  {
+   "t": "poll",
+   "e": "🎄",
+   "q": "Holidays: which is worse?",
+   "o": [
+    [
+     "📅",
+     "Working the holiday"
+    ],
+    [
+     "🔁",
+     "The shift-swap chain of five people"
+    ],
+    [
+     "🍟",
+     "Potluck with six bags of chips"
+    ],
+    [
+     "🎁",
+     "You drew your manager for Secret Santa"
+    ]
+   ],
+   "z": "Secret Santa tip: a nice pen. You can never go wrong with a pen.",
+   "sec": "Rank it",
+   "v": true,
+   "k": "rank-t-10"
+  },
+  {
+   "t": "poll",
+   "e": "😴",
+   "q": "Sleeping after nights: which is worse?",
+   "o": [
+    [
+     "🍂",
+     "Leaf blower outside"
+    ],
+    [
+     "🐕",
+     "Neighbor's dog"
+    ],
+    [
+     "☀️",
+     "Sun through the blinds"
+    ],
+    [
+     "📱",
+     "Phone buzzing nonstop"
+    ]
+   ],
+   "z": "Blackout curtains: the best money a night-shifter ever spends.",
+   "sec": "Rank it",
+   "v": true,
+   "k": "rank-t-11"
+  },
+  {
+   "t": "poll",
+   "e": "🖊️",
+   "q": "Pens: which is worse?",
+   "o": [
+    [
+     "🚶",
+     "Your pen walks away"
+    ],
+    [
+     "🫙",
+     "Out of ink mid-signature"
+    ],
+    [
+     "🔄",
+     "Borrowed it, gave back a different pen"
+    ],
+    [
+     "👆",
+     "The only pen left is the clicky one"
+    ]
+   ],
+   "z": "Check your pocket. It's probably three jobs old.",
+   "sec": "Rank it",
+   "v": true,
+   "k": "rank-t-12"
+  },
+  {
+   "t": "title",
+   "e": "🏁",
+   "h": "Chaos ranked.",
+   "s": "And everyone here survived all of it. Respect.",
+   "sec": "Wrap",
+   "m": "Back to the session",
+   "k": "rank-t-13",
+   "short": true
+  }
+ ]
+}
