@@ -1,0 +1,342 @@
+{
+ "id": "tv-code-vs-real-code",
+ "title": "TV Code vs Real Code",
+ "kick": "🎬 Crowd Work · TV vs Real Code",
+ "datePill": "Bridge · emergency",
+ "foot": "AHA adult BLS/ACLS; Diem et al., NEJM 1996. Check against Keck code policy before use.",
+ "theme": {
+  "bg": "#0f2a2a",
+  "grad": "linear-gradient(160deg,#061515,#0f2a2a 55%,#1a4848)",
+  "glow": "rgba(127,255,224,.26)",
+  "acc": "#7fffe0",
+  "ink": "#061515",
+  "top1": "rgba(127,255,224,.16)",
+  "bad": "rgba(255,80,80,.16)"
+ },
+ "meta": {
+  "cat": "bridge",
+  "needsPhones": false,
+  "refreshed": "2026-12-14",
+  "evergreen": true,
+  "howTo": "Bridge into PCO emergency response. Link to the PCO day 1 room so teams carry over. Reveal, read the one-liner; the last slide hands off to your deck.",
+  "blurb": "Shocking a flat line, the 75% TV survival rate, CPR tempo songs. Leads into emergency response."
+ },
+ "slides": [
+  {
+   "t": "title",
+   "e": "🎬",
+   "h": "TV Code vs Real Code",
+   "s": "Hospital dramas have taught us a lot. Some of it is even true.",
+   "sec": "Start",
+   "m": "Welcome",
+   "k": "tv-cod-0",
+   "short": true
+  },
+  {
+   "t": "poll",
+   "e": "📺",
+   "q": "Which hospital-show trope bugs you most?",
+   "o": [
+    [
+     "⚡",
+     "Shocking a flat line"
+    ],
+    [
+     "💓",
+     "One shock, instantly fine, wisecracking"
+    ],
+    [
+     "🩺",
+     "Doctors doing every nursing job"
+    ],
+    [
+     "🧘",
+     "Everyone perfectly calm with perfect hair"
+    ]
+   ],
+   "z": "Write your complaint letters to the writers' room.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "tv-cod-1"
+  },
+  {
+   "t": "trivia",
+   "e": "⚡",
+   "l": "🎬 TV vs real",
+   "q": "On TV, they shock a flat line. In real life, is asystole shockable?",
+   "o": [
+    [
+     "A",
+     "Yes, always"
+    ],
+    [
+     "B",
+     "Yes, at a higher energy"
+    ],
+    [
+     "C",
+     "No. Asystole is not a shockable rhythm"
+    ],
+    [
+     "D",
+     "Only on night shift"
+    ]
+   ],
+   "a": 2,
+   "r": "Not shockable. Asystole gets CPR and epinephrine, and a search for the cause.",
+   "sec": "TV vs real",
+   "k": "tv-cod-2",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "📺",
+   "l": "🎬 TV vs real",
+   "q": "A 1996 study of ER, Chicago Hope and Rescue 911: what share of TV patients survived the immediate arrest?",
+   "o": [
+    [
+     "A",
+     "About 25%"
+    ],
+    [
+     "B",
+     "About 50%"
+    ],
+    [
+     "C",
+     "About 75%"
+    ],
+    [
+     "D",
+     "Nearly 100%"
+    ]
+   ],
+   "a": 2,
+   "r": "About 75%, and most of them were young trauma patients. Real in-hospital arrests mostly happen to older, sicker patients, and survival is far lower.",
+   "sec": "TV vs real",
+   "k": "tv-cod-3",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🎵",
+   "l": "🎬 TV vs real",
+   "q": "What compression rate should a song match?",
+   "o": [
+    [
+     "A",
+     "60–80 per minute"
+    ],
+    [
+     "B",
+     "80–100 per minute"
+    ],
+    [
+     "C",
+     "100–120 per minute"
+    ],
+    [
+     "D",
+     "140–160 per minute"
+    ]
+   ],
+   "a": 2,
+   "r": "100–120 per minute.",
+   "sec": "TV vs real",
+   "k": "tv-cod-4",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🕺",
+   "l": "🎬 TV vs real",
+   "q": "Which of these songs is in the CPR tempo range (100–120 bpm)?",
+   "o": [
+    [
+     "A",
+     "“Stayin' Alive”"
+    ],
+    [
+     "B",
+     "“Dancing Queen”"
+    ],
+    [
+     "C",
+     "“I Will Survive”"
+    ],
+    [
+     "D",
+     "All three"
+    ]
+   ],
+   "a": 3,
+   "r": "All three show up on CPR tempo lists. “Stayin' Alive” is the classic, at about 104 bpm.",
+   "sec": "TV vs real",
+   "k": "tv-cod-5"
+  },
+  {
+   "t": "trivia",
+   "e": "📏",
+   "l": "🎬 TV vs real",
+   "q": "How deep are adult chest compressions?",
+   "o": [
+    [
+     "A",
+     "About 1 inch"
+    ],
+    [
+     "B",
+     "At least 2 inches (5 cm), not over 2.4"
+    ],
+    [
+     "C",
+     "3–4 inches"
+    ],
+    [
+     "D",
+     "As deep as you can"
+    ]
+   ],
+   "a": 1,
+   "r": "At least 2 inches (5 cm), and no more than 2.4 inches (6 cm). Let the chest fully recoil.",
+   "sec": "TV vs real",
+   "k": "tv-cod-6",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "⏱️",
+   "l": "🎬 TV vs real",
+   "q": "How long should a pulse check take, at most?",
+   "o": [
+    [
+     "A",
+     "5 seconds"
+    ],
+    [
+     "B",
+     "10 seconds"
+    ],
+    [
+     "C",
+     "30 seconds"
+    ],
+    [
+     "D",
+     "As long as it takes"
+    ]
+   ],
+   "a": 1,
+   "r": "No more than 10 seconds. Every pause costs perfusion.",
+   "sec": "TV vs real",
+   "k": "tv-cod-7"
+  },
+  {
+   "t": "trivia",
+   "e": "🔄",
+   "l": "🎬 TV vs real",
+   "q": "How often should compressors switch?",
+   "o": [
+    [
+     "A",
+     "Every 30 seconds"
+    ],
+    [
+     "B",
+     "About every 2 minutes"
+    ],
+    [
+     "C",
+     "Every 5 minutes"
+    ],
+    [
+     "D",
+     "Only when exhausted"
+    ]
+   ],
+   "a": 1,
+   "r": "About every 2 minutes, at the rhythm check. Fatigue sneaks up before you feel it.",
+   "sec": "TV vs real",
+   "k": "tv-cod-8"
+  },
+  {
+   "t": "trivia",
+   "e": "😎",
+   "l": "🎬 TV vs real",
+   "q": "On TV, the hero runs the whole code alone. Real life?",
+   "o": [
+    [
+     "A",
+     "Same: one hero"
+    ],
+    [
+     "B",
+     "A team with roles: compressor, airway, meds, recorder, leader"
+    ],
+    [
+     "C",
+     "Whoever's closest"
+    ],
+    [
+     "D",
+     "The family helps"
+    ]
+   ],
+   "a": 1,
+   "r": "A team with clear roles and closed-loop communication. Less dramatic, much better.",
+   "sec": "TV vs real",
+   "k": "tv-cod-9"
+  },
+  {
+   "t": "list",
+   "e": "📋",
+   "h": "TV vs real",
+   "rows": [
+    [
+     "⚡ Shock a flat line?",
+     "No. Not shockable."
+    ],
+    [
+     "🎵 Compression rate",
+     "100–120 per minute"
+    ],
+    [
+     "📏 Depth",
+     "2–2.4 in (5–6 cm)"
+    ],
+    [
+     "⏱️ Pulse check",
+     "10 seconds or less"
+    ],
+    [
+     "🔄 Switch compressors",
+     "About every 2 min"
+    ]
+   ],
+   "z": "Now let's look at how codes actually run here.",
+   "sec": "Recap",
+   "m": "Recap",
+   "k": "tv-cod-10",
+   "short": true
+  },
+  {
+   "t": "score",
+   "e": "🏆",
+   "h": "Team standings",
+   "s": "Teams on? Here's the board.",
+   "sec": "Score",
+   "m": "Scores",
+   "k": "guess--11"
+  },
+  {
+   "t": "title",
+   "e": "🚨",
+   "h": "Now, the real thing.",
+   "s": "How we call it, who comes, and what you do in the first minutes.",
+   "sec": "Wrap",
+   "m": "Into the session",
+   "k": "tv-cod-12",
+   "short": true
+  }
+ ]
+}

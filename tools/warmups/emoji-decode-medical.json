@@ -1,0 +1,399 @@
+{
+ "id": "emoji-decode-medical",
+ "title": "Emoji Decode: Medical Edition",
+ "kick": "🔤 Crowd Work · Emoji Decode",
+ "datePill": "Team battle",
+ "foot": "",
+ "theme": {
+  "bg": "#3a0f4a",
+  "grad": "linear-gradient(160deg,#1c0626,#3a0f4a 55%,#5e1f78)",
+  "glow": "rgba(240,166,255,.26)",
+  "acc": "#f0a6ff",
+  "ink": "#1c0626",
+  "top1": "rgba(240,166,255,.16)",
+  "bad": "rgba(255,80,80,.16)"
+ },
+ "meta": {
+  "cat": "teambattle",
+  "needsPhones": false,
+  "refreshed": "2026-12-14",
+  "evergreen": true,
+  "howTo": "Show the emoji and let teams shout or vote A–D on phones. Reveal and read the one-liner. With teams on, the score slide keeps the battle going.",
+  "blurb": "🫀🏃‍♂️💨 = tachycardia. Ten medical terms in emoji; teams race to decode."
+ },
+ "slides": [
+  {
+   "t": "title",
+   "e": "🔤",
+   "h": "Emoji Decode: Medical Edition",
+   "s": "Read the emoji, name the term. Teams, phones or shouting.",
+   "sec": "Start",
+   "m": "Welcome",
+   "k": "emoji--0",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "l": "🔤 Emoji Decode",
+   "q": "🫀🏃‍♂️💨",
+   "o": [
+    [
+     "A",
+     "Bradycardia"
+    ],
+    [
+     "B",
+     "Tachycardia"
+    ],
+    [
+     "C",
+     "Asystole"
+    ],
+    [
+     "D",
+     "Hypotension"
+    ]
+   ],
+   "a": 1,
+   "r": "Tachycardia: a heart in a hurry.",
+   "sec": "Decode",
+   "big": true,
+   "k": "emoji--1",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "l": "🔤 Emoji Decode",
+   "q": "🫀🐢",
+   "o": [
+    [
+     "A",
+     "Bradycardia"
+    ],
+    [
+     "B",
+     "Tachypnea"
+    ],
+    [
+     "C",
+     "Syncope"
+    ],
+    [
+     "D",
+     "Angina"
+    ]
+   ],
+   "a": 0,
+   "r": "Bradycardia: a heart taking its time.",
+   "sec": "Decode",
+   "big": true,
+   "k": "emoji--2"
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "l": "🔤 Emoji Decode",
+   "q": "🩸🍬⬆️",
+   "o": [
+    [
+     "A",
+     "Hypoglycemia"
+    ],
+    [
+     "B",
+     "Hyperglycemia"
+    ],
+    [
+     "C",
+     "Hypernatremia"
+    ],
+    [
+     "D",
+     "Anemia"
+    ]
+   ],
+   "a": 1,
+   "r": "Hyperglycemia: high blood sugar.",
+   "sec": "Decode",
+   "big": true,
+   "k": "emoji--3",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "l": "🔤 Emoji Decode",
+   "q": "🩸💪⬆️",
+   "o": [
+    [
+     "A",
+     "Hypotension"
+    ],
+    [
+     "B",
+     "Hypertension"
+    ],
+    [
+     "C",
+     "Hypoxia"
+    ],
+    [
+     "D",
+     "Hyperthermia"
+    ]
+   ],
+   "a": 1,
+   "r": "Hypertension: blood pushing hard.",
+   "sec": "Decode",
+   "big": true,
+   "k": "emoji--4"
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "l": "🔤 Emoji Decode",
+   "q": "👃🩸",
+   "o": [
+    [
+     "A",
+     "Hemoptysis"
+    ],
+    [
+     "B",
+     "Hematuria"
+    ],
+    [
+     "C",
+     "Epistaxis"
+    ],
+    [
+     "D",
+     "Hematemesis"
+    ]
+   ],
+   "a": 2,
+   "r": "Epistaxis: a nosebleed with a Greek name.",
+   "sec": "Decode",
+   "big": true,
+   "k": "emoji--5",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "l": "🔤 Emoji Decode",
+   "q": "🫁💨💨💨",
+   "o": [
+    [
+     "A",
+     "Apnea"
+    ],
+    [
+     "B",
+     "Tachypnea"
+    ],
+    [
+     "C",
+     "Bradypnea"
+    ],
+    [
+     "D",
+     "Dyspnea"
+    ]
+   ],
+   "a": 1,
+   "r": "Tachypnea: fast breathing.",
+   "sec": "Decode",
+   "big": true,
+   "k": "emoji--6"
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "l": "🔤 Emoji Decode",
+   "q": "🧠⚡",
+   "o": [
+    [
+     "A",
+     "Seizure"
+    ],
+    [
+     "B",
+     "Stroke"
+    ],
+    [
+     "C",
+     "Syncope"
+    ],
+    [
+     "D",
+     "Migraine"
+    ]
+   ],
+   "a": 0,
+   "r": "Seizure: an electrical storm in the brain.",
+   "sec": "Decode",
+   "big": true,
+   "k": "emoji--7",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "l": "🔤 Emoji Decode",
+   "q": "🌡️⬆️🔥",
+   "o": [
+    [
+     "A",
+     "Hypothermia"
+    ],
+    [
+     "B",
+     "Fever"
+    ],
+    [
+     "C",
+     "Hyperkalemia"
+    ],
+    [
+     "D",
+     "Sepsis"
+    ]
+   ],
+   "a": 1,
+   "r": "Fever (pyrexia).",
+   "sec": "Decode",
+   "big": true,
+   "k": "emoji--8"
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "l": "🔤 Emoji Decode",
+   "q": "🧂⬇️💧",
+   "o": [
+    [
+     "A",
+     "Hyponatremia"
+    ],
+    [
+     "B",
+     "Hypokalemia"
+    ],
+    [
+     "C",
+     "Dehydration"
+    ],
+    [
+     "D",
+     "Hypercalcemia"
+    ]
+   ],
+   "a": 0,
+   "r": "Hyponatremia: low sodium.",
+   "sec": "Decode",
+   "big": true,
+   "k": "emoji--9"
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "l": "🔤 Emoji Decode",
+   "q": "🌀🧠😵‍💫",
+   "o": [
+    [
+     "A",
+     "Vertigo"
+    ],
+    [
+     "B",
+     "Aphasia"
+    ],
+    [
+     "C",
+     "Ataxia"
+    ],
+    [
+     "D",
+     "Delirium"
+    ]
+   ],
+   "a": 0,
+   "r": "Vertigo: the room spins, you don't.",
+   "sec": "Decode",
+   "big": true,
+   "k": "emoji--10"
+  },
+  {
+   "t": "list",
+   "e": "📋",
+   "h": "Decoded",
+   "rows": [
+    [
+     "🫀🏃‍♂️💨",
+     "Tachycardia"
+    ],
+    [
+     "👃🩸",
+     "Epistaxis"
+    ],
+    [
+     "🧠⚡",
+     "Seizure"
+    ],
+    [
+     "🧂⬇️💧",
+     "Hyponatremia"
+    ],
+    [
+     "🌀🧠😵‍💫",
+     "Vertigo"
+    ]
+   ],
+   "z": "Your next chart note, but in emoji. (Please don't.)",
+   "sec": "Recap",
+   "m": "Recap",
+   "k": "emoji--11",
+   "short": true
+  },
+  {
+   "t": "score",
+   "e": "🏆",
+   "h": "Team standings",
+   "s": "Teams on? Here's the board.",
+   "sec": "Score",
+   "m": "Scores",
+   "k": "guess--11"
+  },
+  {
+   "t": "poll",
+   "e": "🏅",
+   "q": "Hardest one to decode?",
+   "o": [
+    [
+     "👃🩸",
+     "Epistaxis"
+    ],
+    [
+     "🧂⬇️💧",
+     "Hyponatremia"
+    ],
+    [
+     "🌀🧠😵‍💫",
+     "Vertigo"
+    ],
+    [
+     "🫁💨💨💨",
+     "Tachypnea"
+    ]
+   ],
+   "z": "Make your own for the next huddle. Winner gets bragging rights.",
+   "sec": "Wrap",
+   "v": true,
+   "k": "emoji--13",
+   "short": true
+  }
+ ]
+}

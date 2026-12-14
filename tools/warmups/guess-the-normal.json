@@ -1,0 +1,342 @@
+{
+ "id": "guess-the-normal",
+ "title": "Guess the Normal: Hemodynamics",
+ "kick": "🎯 Crowd Work · Guess the Normal",
+ "datePill": "Bridge · hemodynamics",
+ "foot": "Typical adult reference ranges; sources vary slightly. Check against the HemoSphere / Keck reference before use.",
+ "theme": {
+  "bg": "#13203f",
+  "grad": "linear-gradient(160deg,#080f20,#13203f 55%,#203a6e)",
+  "glow": "rgba(158,197,255,.26)",
+  "acc": "#9ec5ff",
+  "ink": "#080f20",
+  "top1": "rgba(158,197,255,.16)",
+  "bad": "rgba(255,80,80,.16)"
+ },
+ "meta": {
+  "cat": "bridge",
+  "needsPhones": false,
+  "refreshed": "2026-12-14",
+  "evergreen": true,
+  "howTo": "Bridge into the PA catheter primer. Link to the PA catheter room so phones stay joined. Reveal, read the one-liner; the cheat-sheet slide is worth a pause.",
+  "blurb": "Guess the normal RAP, PA pressures, wedge, CO/CI, SvO₂ and SVR. Leads into the PA catheter primer."
+ },
+ "slides": [
+  {
+   "t": "title",
+   "e": "🎯",
+   "h": "Guess the Normal",
+   "s": "Before we float a catheter, let's see what “normal” looks like.",
+   "sec": "Start",
+   "m": "Welcome",
+   "k": "guess--0",
+   "short": true
+  },
+  {
+   "t": "poll",
+   "e": "🫀",
+   "q": "How many PA catheters have you cared for?",
+   "o": [
+    [
+     "0️⃣",
+     "None yet"
+    ],
+    [
+     "🖐️",
+     "A handful"
+    ],
+    [
+     "🔟",
+     "Ten or more"
+    ],
+    [
+     "🧙",
+     "I've lost count"
+    ]
+   ],
+   "z": "Every level in the room helps today. Experts: be gentle.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "guess--1"
+  },
+  {
+   "t": "trivia",
+   "e": "💧",
+   "l": "🎯 Guess the normal",
+   "q": "Normal right atrial pressure (CVP)?",
+   "o": [
+    [
+     "A",
+     "0–1 mmHg"
+    ],
+    [
+     "B",
+     "2–6 mmHg"
+    ],
+    [
+     "C",
+     "10–15 mmHg"
+    ],
+    [
+     "D",
+     "20–25 mmHg"
+    ]
+   ],
+   "a": 1,
+   "r": "About 2–6 mmHg.",
+   "sec": "Normals",
+   "k": "guess--2",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "📈",
+   "l": "🎯 Guess the normal",
+   "q": "Normal pulmonary artery systolic pressure?",
+   "o": [
+    [
+     "A",
+     "5–10 mmHg"
+    ],
+    [
+     "B",
+     "15–25 mmHg"
+    ],
+    [
+     "C",
+     "40–50 mmHg"
+    ],
+    [
+     "D",
+     "90–120 mmHg"
+    ]
+   ],
+   "a": 1,
+   "r": "About 15–25 mmHg. If you guessed 90–120, that's the aorta.",
+   "sec": "Normals",
+   "k": "guess--3",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "📉",
+   "l": "🎯 Guess the normal",
+   "q": "Normal pulmonary artery diastolic pressure?",
+   "o": [
+    [
+     "A",
+     "0–2 mmHg"
+    ],
+    [
+     "B",
+     "8–15 mmHg"
+    ],
+    [
+     "C",
+     "20–30 mmHg"
+    ],
+    [
+     "D",
+     "60–80 mmHg"
+    ]
+   ],
+   "a": 1,
+   "r": "About 8–15 mmHg.",
+   "sec": "Normals",
+   "k": "guess--4"
+  },
+  {
+   "t": "trivia",
+   "e": "🎈",
+   "l": "🎯 Guess the normal",
+   "q": "Normal wedge pressure (PAWP)?",
+   "o": [
+    [
+     "A",
+     "0–2 mmHg"
+    ],
+    [
+     "B",
+     "6–12 mmHg"
+    ],
+    [
+     "C",
+     "20–30 mmHg"
+    ],
+    [
+     "D",
+     "40–50 mmHg"
+    ]
+   ],
+   "a": 1,
+   "r": "About 6–12 mmHg. It estimates left-sided filling.",
+   "sec": "Normals",
+   "k": "guess--5",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🚰",
+   "l": "🎯 Guess the normal",
+   "q": "Normal cardiac output?",
+   "o": [
+    [
+     "A",
+     "1–2 L/min"
+    ],
+    [
+     "B",
+     "4–8 L/min"
+    ],
+    [
+     "C",
+     "10–12 L/min"
+    ],
+    [
+     "D",
+     "15–20 L/min"
+    ]
+   ],
+   "a": 1,
+   "r": "About 4–8 L/min.",
+   "sec": "Normals",
+   "k": "guess--6",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "📐",
+   "l": "🎯 Guess the normal",
+   "q": "Normal cardiac index?",
+   "o": [
+    [
+     "A",
+     "1.0–1.5 L/min/m²"
+    ],
+    [
+     "B",
+     "2.5–4.0 L/min/m²"
+    ],
+    [
+     "C",
+     "5–7 L/min/m²"
+    ],
+    [
+     "D",
+     "8–10 L/min/m²"
+    ]
+   ],
+   "a": 1,
+   "r": "About 2.5–4.0 L/min/m²: output adjusted for body size.",
+   "sec": "Normals",
+   "k": "guess--7"
+  },
+  {
+   "t": "trivia",
+   "e": "🫁",
+   "l": "🎯 Guess the normal",
+   "q": "Normal mixed venous oxygen saturation (SvO₂)?",
+   "o": [
+    [
+     "A",
+     "20–40%"
+    ],
+    [
+     "B",
+     "60–80%"
+    ],
+    [
+     "C",
+     "90–95%"
+    ],
+    [
+     "D",
+     "98–100%"
+    ]
+   ],
+   "a": 1,
+   "r": "About 60–80%. That's what's left after the tissues have taken their share.",
+   "sec": "Normals",
+   "k": "guess--8"
+  },
+  {
+   "t": "trivia",
+   "e": "🧱",
+   "l": "🎯 Guess the normal",
+   "q": "Normal systemic vascular resistance (SVR)?",
+   "o": [
+    [
+     "A",
+     "100–300 dyn·s/cm⁵"
+    ],
+    [
+     "B",
+     "800–1,200 dyn·s/cm⁵"
+    ],
+    [
+     "C",
+     "2,500–3,000 dyn·s/cm⁵"
+    ],
+    [
+     "D",
+     "5,000+ dyn·s/cm⁵"
+    ]
+   ],
+   "a": 1,
+   "r": "About 800–1,200 dyn·s/cm⁵.",
+   "sec": "Normals",
+   "k": "guess--9"
+  },
+  {
+   "t": "list",
+   "e": "📋",
+   "h": "Your cheat sheet",
+   "rows": [
+    [
+     "💧 RAP / CVP",
+     "2–6 mmHg"
+    ],
+    [
+     "📈 PA systolic / diastolic",
+     "15–25 / 8–15 mmHg"
+    ],
+    [
+     "🎈 PAWP",
+     "6–12 mmHg"
+    ],
+    [
+     "🚰 CO / CI",
+     "4–8 L/min · 2.5–4.0"
+    ],
+    [
+     "🫁 SvO₂",
+     "60–80%"
+    ]
+   ],
+   "z": "Keep these handy. Our patient is about to drift away from them.",
+   "sec": "Recap",
+   "m": "Cheat sheet",
+   "k": "guess--10",
+   "short": true
+  },
+  {
+   "t": "score",
+   "e": "🏆",
+   "h": "Team standings",
+   "s": "Teams on? Here's the board.",
+   "sec": "Score",
+   "m": "Scores",
+   "k": "guess--11"
+  },
+  {
+   "t": "title",
+   "e": "🎈",
+   "h": "Now, let's float one.",
+   "s": "Our patient is getting sicker. Let's see what the numbers say.",
+   "sec": "Wrap",
+   "m": "Into the session",
+   "k": "guess--12",
+   "short": true
+  }
+ ]
+}

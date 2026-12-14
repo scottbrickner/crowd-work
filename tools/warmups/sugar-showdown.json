@@ -1,0 +1,338 @@
+{
+ "id": "sugar-showdown",
+ "title": "Sugar Showdown",
+ "kick": "🍬 Crowd Work · Sugar Showdown",
+ "datePill": "Bridge · glycemic",
+ "foot": "National references (ADA). Check against Keck hypoglycemia protocol before use.",
+ "theme": {
+  "bg": "#4a2a06",
+  "grad": "linear-gradient(160deg,#261402,#4a2a06 55%,#7a4a10)",
+  "glow": "rgba(255,210,122,.26)",
+  "acc": "#ffd27a",
+  "ink": "#261402",
+  "top1": "rgba(255,210,122,.16)",
+  "bad": "rgba(255,80,80,.16)"
+ },
+ "meta": {
+  "cat": "bridge",
+  "needsPhones": false,
+  "refreshed": "2026-12-14",
+  "evergreen": true,
+  "howTo": "Bridge into NO1 glycemic. Best linked to the NO1 glycemic room so phones stay joined. Reveal, read the one-liner; the last slide hands off to your deck.",
+  "blurb": "Cola vs D50 vs glucose tabs, the 15-15 rule, and the numbers that matter. Leads into glycemic management."
+ },
+ "slides": [
+  {
+   "t": "title",
+   "e": "🍬",
+   "h": "Sugar Showdown",
+   "s": "Before we talk glucose at the bedside, let's talk glucose in your cup.",
+   "sec": "Start",
+   "m": "Welcome",
+   "k": "sugar--0",
+   "short": true
+  },
+  {
+   "t": "poll",
+   "e": "🥤",
+   "q": "What's your afternoon pick-me-up?",
+   "o": [
+    [
+     "☕",
+     "Coffee, black"
+    ],
+    [
+     "🧋",
+     "Something sweet with whipped cream"
+    ],
+    [
+     "🥤",
+     "Soda"
+    ],
+    [
+     "🍎",
+     "A snack and water"
+    ]
+   ],
+   "z": "Hold that thought. We're about to count its sugar.",
+   "sec": "Warm-up",
+   "v": true,
+   "k": "sugar--1"
+  },
+  {
+   "t": "trivia",
+   "e": "🥤",
+   "l": "🍬 Sugar Showdown",
+   "q": "Which has the MOST sugar?",
+   "o": [
+    [
+     "A",
+     "A 12-oz can of cola"
+    ],
+    [
+     "B",
+     "One D50 syringe (50 mL)"
+    ],
+    [
+     "C",
+     "Four glucose tablets"
+    ],
+    [
+     "D",
+     "Nobody wants to know"
+    ]
+   ],
+   "a": 0,
+   "r": "The cola: about 39 g. A D50 syringe is 25 g; four glucose tablets are about 16 g.",
+   "sec": "Showdown",
+   "k": "sugar--2",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "💉",
+   "l": "🍬 Sugar Showdown",
+   "q": "How many grams of dextrose are in one 50 mL syringe of D50?",
+   "o": [
+    [
+     "A",
+     "5 g"
+    ],
+    [
+     "B",
+     "12.5 g"
+    ],
+    [
+     "C",
+     "25 g"
+    ],
+    [
+     "D",
+     "50 g"
+    ]
+   ],
+   "a": 2,
+   "r": "25 g. 50% means 0.5 g per mL, times 50 mL.",
+   "sec": "Showdown",
+   "k": "sugar--3",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🥄",
+   "l": "🍬 Sugar Showdown",
+   "q": "About how many teaspoons of sugar are in a 12-oz can of cola?",
+   "o": [
+    [
+     "A",
+     "About 2"
+    ],
+    [
+     "B",
+     "About 5"
+    ],
+    [
+     "C",
+     "About 10"
+    ],
+    [
+     "D",
+     "About 20"
+    ]
+   ],
+   "a": 2,
+   "r": "About 10. One teaspoon is roughly 4 g, and the can has about 39 g.",
+   "sec": "Showdown",
+   "k": "sugar--4"
+  },
+  {
+   "t": "trivia",
+   "e": "🍬",
+   "l": "🍬 Sugar Showdown",
+   "q": "In the “15-15 rule” for low blood sugar, what do the 15s mean?",
+   "o": [
+    [
+     "A",
+     "15 units, 15 minutes"
+    ],
+    [
+     "B",
+     "15 g of fast carbs, recheck in 15 minutes"
+    ],
+    [
+     "C",
+     "15 mL of juice, 15 sips"
+    ],
+    [
+     "D",
+     "15 mg/dL, 15 seconds"
+    ]
+   ],
+   "a": 1,
+   "r": "15 g of fast-acting carbohydrate, then recheck in 15 minutes. Repeat if still low.",
+   "sec": "Showdown",
+   "k": "sugar--5",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "💊",
+   "l": "🍬 Sugar Showdown",
+   "q": "Most glucose tablets are about 4 g each. How many for 15–16 g?",
+   "o": [
+    [
+     "A",
+     "1"
+    ],
+    [
+     "B",
+     "2"
+    ],
+    [
+     "C",
+     "4"
+    ],
+    [
+     "D",
+     "8"
+    ]
+   ],
+   "a": 2,
+   "r": "Four tablets: about 16 g.",
+   "sec": "Showdown",
+   "k": "sugar--6"
+  },
+  {
+   "t": "trivia",
+   "e": "📉",
+   "l": "🍬 Sugar Showdown",
+   "q": "Below what level does the ADA call it hypoglycemia (level 1)?",
+   "o": [
+    [
+     "A",
+     "Below 100 mg/dL"
+    ],
+    [
+     "B",
+     "Below 70 mg/dL"
+    ],
+    [
+     "C",
+     "Below 54 mg/dL"
+    ],
+    [
+     "D",
+     "Below 40 mg/dL"
+    ]
+   ],
+   "a": 1,
+   "r": "Below 70 mg/dL is level 1. Below 54 mg/dL is level 2, clinically significant.",
+   "sec": "Showdown",
+   "k": "sugar--7",
+   "short": true
+  },
+  {
+   "t": "trivia",
+   "e": "🌅",
+   "l": "🍬 Sugar Showdown",
+   "q": "A normal fasting blood sugar is…",
+   "o": [
+    [
+     "A",
+     "Under 100 mg/dL"
+    ],
+    [
+     "B",
+     "100–125 mg/dL"
+    ],
+    [
+     "C",
+     "126–180 mg/dL"
+    ],
+    [
+     "D",
+     "Over 180 mg/dL"
+    ]
+   ],
+   "a": 0,
+   "r": "Under 100 mg/dL. 100–125 is prediabetes range; 126+ on repeat testing is diabetes.",
+   "sec": "Showdown",
+   "k": "sugar--8"
+  },
+  {
+   "t": "trivia",
+   "e": "🧪",
+   "l": "🍬 Sugar Showdown",
+   "q": "An A1c at or above what number meets the diabetes diagnosis?",
+   "o": [
+    [
+     "A",
+     "5.0%"
+    ],
+    [
+     "B",
+     "5.7%"
+    ],
+    [
+     "C",
+     "6.5%"
+    ],
+    [
+     "D",
+     "8.0%"
+    ]
+   ],
+   "a": 2,
+   "r": "6.5% or higher. 5.7–6.4% is the prediabetes range.",
+   "sec": "Showdown",
+   "k": "sugar--9"
+  },
+  {
+   "t": "list",
+   "e": "📋",
+   "h": "Sugar, by the gram",
+   "rows": [
+    [
+     "🥤 12-oz can of cola",
+     "~39 g"
+    ],
+    [
+     "💉 D50, 50 mL",
+     "25 g"
+    ],
+    [
+     "💊 Four glucose tablets",
+     "~16 g"
+    ],
+    [
+     "🍬 The 15-15 rule",
+     "15 g, recheck in 15 min"
+    ]
+   ],
+   "z": "Now for the bedside version: let's get into glycemic management.",
+   "sec": "Recap",
+   "m": "Recap",
+   "k": "sugar--10",
+   "short": true
+  },
+  {
+   "t": "score",
+   "e": "🏆",
+   "h": "Team standings",
+   "s": "Teams on? Here's the board.",
+   "sec": "Score",
+   "m": "Scores",
+   "k": "guess--11"
+  },
+  {
+   "t": "title",
+   "e": "🩺",
+   "h": "Now, the bedside version.",
+   "s": "Targets, insulin and what to do when the number is low. Let's go.",
+   "sec": "Wrap",
+   "m": "Into the session",
+   "k": "sugar--12",
+   "short": true
+  }
+ ]
+}
