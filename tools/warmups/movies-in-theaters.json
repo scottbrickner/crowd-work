@@ -2,8 +2,8 @@
  "id": "movies-in-theaters",
  "title": "Movies — Hits & Flops",
  "kick": "🎬 Crowd Work · At the Movies",
- "datePill": "Thanksgiving · Nov 26–30",
- "foot": "Domestic box office · TheWrap, Deseret News, CNBC, /Film · Dec 2026",
+ "datePill": "Weekend · Dec 11–13",
+ "foot": "Domestic box office, weekend of Dec 11–13, 2026 · Rotten Tomatoes (Box Office Mojo data), NBC LA, Movie’n’co · Dec 13, 2026",
  "theme": {
   "bg": "#2b0f2e",
   "grad": "linear-gradient(160deg,#1a1027,#2b0f2e 55%,#3d0d1f)",
@@ -16,313 +16,325 @@
  "meta": {
   "cat": "popculture",
   "needsPhones": false,
-  "refreshed": "2026-12-02",
+  "refreshed": "2026-12-15",
   "evergreen": false,
   "howTo": "Press P for the QR. Polls: read it, about 20 s, Space to reveal. Emoji rounds: let them shout before you reveal. Skip to the Hits list if time is short.",
-  "blurb": "Thanksgiving box office: polls, emoji decode, hits and flops."
+  "blurb": "Mid-December box office: polls, holiday emoji decode, hits and flops."
  },
  "slides": [
   {
    "t": "title",
    "e": "🍿",
    "h": "At the Movies",
-   "s": "Thanksgiving weekend box office · hands up, popcorn down",
+   "s": "Weekend of Dec 11–13 · the calm before Dune and Avengers",
    "sec": "Start",
    "m": "Intro",
-   "k": "0",
-   "short": true
+   "short": true,
+   "k": "202612-0"
   },
   {
    "t": "poll",
-   "e": "🎟️",
-   "q": "When did you last go to the movies?",
+   "e": "🎄",
+   "q": "Your holiday movie tradition?",
    "o": [
     [
-     "🦃",
-     "Over Thanksgiving"
+     "🔁",
+     "Same classic, every single year"
     ],
     [
-     "🍂",
-     "This fall"
-    ],
-    [
-     "📅",
-     "Sometime this year"
-    ],
-    [
-     "🦠",
-     "Before the pandemic"
+     "🎟️",
+     "A theater on Christmas Day"
     ],
     [
      "🛋️",
-     "Does my couch count?"
-    ]
-   ],
-   "z": "Couch people: your popcorn is cheaper and your seat reclines. We see the appeal.",
-   "sec": "Warm-up",
-   "v": true,
-   "k": "1",
-   "short": true
-  },
-  {
-   "t": "poll",
-   "e": "😴",
-   "q": "Have you ever fallen asleep in a movie you paid for?",
-   "o": [
-    [
-     "😇",
-     "Never"
+     "Whatever’s on, in pajamas"
     ],
     [
-     "☝️",
-     "Once"
-    ],
-    [
-     "💤",
-     "It’s my favorite nap spot"
+     "😴",
+     "Asleep in the first 20 minutes"
     ],
     [
      "🦉",
-     "Night shift — every single time"
+     "Working the holiday — movie on my break"
     ]
    ],
-   "z": "That’s not sleeping. That’s a $22 nap with a soundtrack.",
+   "z": "Same-classic people: you could do the whole thing from memory, couldn’t you.",
    "sec": "Warm-up",
    "v": true,
-   "k": "2",
-   "short": true
+   "short": true,
+   "k": "202612-1"
   },
   {
    "t": "poll",
-   "e": "🍿",
-   "q": "What’s your popcorn strategy?",
+   "e": "⏳",
+   "q": "How long can you sit through a movie before you need a break?",
    "o": [
     [
-     "🥡",
-     "Small, like a responsible adult"
+     "⏱️",
+     "90 minutes, tops"
     ],
     [
-     "🪣",
-     "Large, gone before the trailers end"
+     "🕑",
+     "About two hours"
+    ],
+    [
+     "🏋️",
+     "Three hours. Bring it."
+    ],
+    [
+     "⏸️",
+     "I pause it at home — that’s the point"
+    ],
+    [
+     "🚻",
+     "Bathroom run at the worst possible moment"
+    ]
+   ],
+   "z": "Next weekend brings two very long movies. Hydrate strategically.",
+   "sec": "Warm-up",
+   "v": true,
+   "short": true,
+   "k": "202612-2"
+  },
+  {
+   "t": "poll",
+   "e": "🍫",
+   "q": "Your movie-theater order?",
+   "o": [
+    [
+     "🍿",
+     "Popcorn, extra butter"
+    ],
+    [
+     "🍬",
+     "Candy, the big box"
+    ],
+    [
+     "🌭",
+     "An actual meal"
+    ],
+    [
+     "🥤",
+     "A soda the size of my head"
     ],
     [
      "🎒",
-     "Smuggled snacks in my bag"
-    ],
-    [
-     "🚫",
-     "No snacks. I’m here for the art."
+     "Whatever’s in my bag"
     ]
    ],
-   "z": "Smugglers: we’re not telling. Theaters, if you’re listening — we didn’t see anything.",
+   "z": "Bag people: we didn’t see anything. Neither did the theater.",
    "sec": "Warm-up",
    "v": true,
-   "k": "3"
+   "k": "202612-3"
   },
   {
    "t": "poll",
-   "e": "🚪",
-   "q": "Have you ever walked out of a movie?",
+   "e": "💺",
+   "q": "Where do you sit?",
    "o": [
     [
-     "🧱",
-     "Never — I finish what I start"
+     "🎯",
+     "Dead center"
     ],
     [
-     "☝️",
-     "Once"
+     "🚪",
+     "Aisle — for the quick exit"
     ],
     [
-     "🏃",
-     "Multiple times"
+     "🔝",
+     "Back row"
     ],
     [
-     "💔",
-     "Yes… it was a date"
+     "👀",
+     "Front row, neck be damned"
+    ],
+    [
+     "🛋️",
+     "Recliner or nothing"
     ]
    ],
-   "z": "Date walk-outs: was it the movie or the date?",
+   "z": "Aisle people: same energy as sitting near the door in a code debrief.",
    "sec": "Warm-up",
    "v": true,
-   "k": "4"
+   "k": "202612-4"
   },
   {
    "t": "trivia",
    "e": "🏆",
-   "q": "Guess: What was #1 at the box office over Thanksgiving?",
+   "q": "Guess: What was #1 at the box office last weekend (Dec 11–13)?",
    "o": [
     [
      "A",
-     "Hexed (Disney animation)"
-    ],
-    [
-     "B",
-     "Focker-in-Law"
-    ],
-    [
-     "C",
      "The Hunger Games: Sunrise on the Reaping"
     ],
     [
+     "B",
+     "Zero A.D.: The Birth of Christ"
+    ],
+    [
+     "C",
+     "Hexed"
+    ],
+    [
      "D",
-     "The Cat in the Hat"
+     "Focker-In-Law"
     ]
    ],
-   "a": 2,
-   "r": "Hunger Games: Sunrise on the Reaping — $83.5M over 5 days, its 2nd weekend on top.",
+   "a": 1,
+   "r": "Zero A.D.: The Birth of Christ — $14.0M opening, Angel Studios’ first-ever #1. Hunger Games was a close #2 ($13.1M).",
    "sec": "Guess",
-   "k": "5",
-   "short": true
+   "short": true,
+   "k": "202612-5"
   },
   {
    "t": "trivia",
    "e": "🔤",
-   "q": "🚢🧊💔🎻",
+   "q": "🏠👦🎄🪤",
    "o": [
     [
      "A",
-     "Titanic"
+     "Home Alone"
     ],
     [
      "B",
-     "Jaws"
+     "Elf"
     ],
     [
      "C",
-     "Life of Pi"
+     "The Santa Clause"
     ],
     [
      "D",
-     "The Poseidon Adventure"
+     "Christmas Vacation"
     ]
    ],
    "a": 0,
-   "r": "Titanic. There was room on the door. We will not be taking questions.",
+   "r": "Home Alone — 1990, and still the gold standard in DIY home security.",
    "sec": "Emoji Decode",
    "l": "🔤 Emoji Decode",
    "big": true,
-   "k": "6",
-   "short": true
+   "short": true,
+   "k": "202612-6"
   },
   {
    "t": "trivia",
    "e": "🔤",
-   "q": "🩺👨😬👴🐈",
+   "q": "🧝📏🍝🍬",
    "o": [
     [
      "A",
-     "Patch Adams"
+     "The Grinch"
     ],
     [
      "B",
-     "Meet the Parents"
+     "Elf"
     ],
     [
      "C",
-     "Doctor Dolittle"
+     "Jingle All the Way"
     ],
     [
      "D",
-     "The Intern"
+     "The Polar Express"
     ]
    ],
    "a": 1,
-   "r": "Meet the Parents — Greg Focker, nurse icon. The sequel, Focker-in-Law, is in theaters now.",
+   "r": "Elf — spaghetti with syrup. Not a recommended diet. We have dietitians for that.",
    "sec": "Emoji Decode",
    "l": "🔤 Emoji Decode",
    "big": true,
-   "k": "7"
+   "k": "202612-7"
   },
   {
    "t": "trivia",
    "e": "🔤",
-   "q": "🐱🎩🌧️🏠",
+   "q": "🏜️🪱🌶️",
    "o": [
     [
      "A",
-     "Puss in Boots"
+     "The Mummy"
     ],
     [
      "B",
-     "The Cat in the Hat"
+     "Tremors"
     ],
     [
      "C",
-     "Garfield"
+     "Dune"
     ],
     [
      "D",
-     "Paddington"
+     "Lawrence of Arabia"
     ]
    ],
-   "a": 1,
-   "r": "The Cat in the Hat — this year’s $90M version. Rainy-day chaos, as promised.",
+   "a": 2,
+   "r": "Dune — Part Three opens this Friday.",
    "sec": "Emoji Decode",
    "l": "🔤 Emoji Decode",
    "big": true,
-   "k": "8"
+   "k": "202612-8"
   },
   {
    "t": "trivia",
    "e": "🔤",
-   "q": "🏹🔥👧🍞",
+   "q": "🦸🛡️🔨💎",
    "o": [
     [
      "A",
-     "Brave"
+     "Justice League"
     ],
     [
      "B",
-     "The Hunger Games"
+     "The Incredibles"
     ],
     [
      "C",
-     "Robin Hood"
+     "Guardians of the Galaxy"
     ],
     [
      "D",
-     "Divergent"
+     "The Avengers"
     ]
    ],
-   "a": 1,
-   "r": "The Hunger Games — Sunrise on the Reaping topped Thanksgiving weekend.",
+   "a": 3,
+   "r": "The Avengers — Avengers: Doomsday opens this Friday too. Big weekend for long movies.",
    "sec": "Emoji Decode",
    "l": "🔤 Emoji Decode",
    "big": true,
-   "k": "9"
+   "k": "202612-9"
   },
   {
    "t": "list",
    "e": "🏆",
-   "h": "The Hits · Thanksgiving 5-day",
+   "h": "The Hits · Weekend of Dec 11–13",
    "rows": [
     [
-     "<b>Hunger Games: Sunrise on the Reaping</b> · week 2",
-     "$83.5M",
+     "<b>Zero A.D.: The Birth of Christ</b> · new",
+     "$14.0M",
      "top1"
     ],
     [
-     "<b>Focker-in-Law</b> · new",
-     "$39.5M"
+     "<b>Hunger Games: Sunrise on the Reaping</b> · week 4",
+     "$13.1M"
     ],
     [
-     "<b>Hexed</b> · Disney animation, new",
-     "$32M"
+     "<b>Focker-In-Law</b> · week 3",
+     "$6.0M"
     ],
     [
-     "<b>Ebenezer</b>",
-     "$12M"
+     "<b>Hexed</b> · Disney animation, week 3",
+     "$4.5M"
     ],
     [
-     "<b>I Play Rocky</b>",
-     "$9M"
+     "<b>Ebenezer</b> · week 5",
+     "$3.6M"
     ]
    ],
-   "z": "The whole holiday weekend made about $223M — roughly 23% below last year.",
+   "z": "Hunger Games is at $289.8M domestic. Sunday estimates via Box Office Mojo, Dec 13.",
    "sec": "Hits",
-   "m": "The Hits · Thanksgiving 5-day",
-   "k": "10",
-   "short": true
+   "m": "The Hits · Weekend of Dec 11–13",
+   "short": true,
+   "k": "202612-10"
   },
   {
    "t": "list",
@@ -331,24 +343,24 @@
    "rows": [
     [
      "<b>Hexed</b> · Disney",
-     "Cost $200M+. Opened to $32M.",
+     "Reported $200M budget. $47.8M domestic so far.",
      "bad"
     ],
     [
-     "<b>The Cat in the Hat</b> · Warner Bros.",
-     "$90M budget, $20M opening",
+     "<b>Focker-In-Law</b> · Universal",
+     "$63.8M after three weekends. The in-laws aren’t staying long.",
      "bad"
     ],
     [
-     "<b>Desert Warrior</b> · 2026’s biggest bomb",
-     "$150M budget. $742K worldwide. 💀",
+     "<b>I Play Rocky</b>",
+     "$30M budget, $32.1M domestic. A split decision.",
      "bad"
     ]
    ],
-   "z": "Hands up if you saw Desert Warrior. …All three of you.",
+   "z": "Hands up if you saw any of these. Thank you for your service to cinema.",
    "sec": "Flops",
    "m": "The Flops",
-   "k": "11"
+   "k": "202612-11"
   },
   {
    "t": "score",
@@ -357,35 +369,35 @@
    "s": "Pop culture counts. Yes, really.",
    "sec": "Score",
    "m": "Team standings",
-   "k": "12"
+   "k": "202612-12"
   },
   {
    "t": "poll",
    "e": "🎤",
-   "q": "Which one would you actually pay full price to see?",
+   "q": "Next weekend: which one are you seeing?",
    "o": [
     [
-     "🏹",
-     "Hunger Games: Sunrise on the Reaping"
+     "🏜️",
+     "Dune: Part Three"
     ],
     [
-     "👴",
-     "Focker-in-Law"
+     "🦸",
+     "Avengers: Doomsday"
     ],
     [
-     "🪄",
-     "Hexed"
+     "🍿",
+     "Both. Double feature."
     ],
     [
      "📺",
-     "None — I’ll wait for streaming"
+     "Neither — I’ll wait for streaming"
     ]
    ],
-   "z": "Pitch your pick to the room in 10 words or less. Go.",
+   "z": "Double-feature people: that’s a full shift in a theater seat. Respect.",
    "sec": "Wrap",
    "v": true,
-   "k": "13",
-   "short": true
+   "short": true,
+   "k": "202612-13"
   }
  ]
 }

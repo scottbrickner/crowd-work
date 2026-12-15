@@ -2,8 +2,8 @@
  "id": "hottest-music-hit",
  "title": "Music — Hits & the Questionable",
  "kick": "🎧 Crowd Work · On Repeat",
- "datePill": "Billboard Hot 100 · Dec 5",
- "foot": "Billboard Hot 100 (chart dated Dec 5, 2026), Billboard, Silas Critiques",
+ "datePill": "Billboard Hot 100 · Dec 19",
+ "foot": "Billboard Hot 100, chart dated Dec 19, 2026 · Billboard (via Yahoo), Dec 14, 2026",
  "theme": {
   "bg": "#2a1060",
   "grad": "linear-gradient(160deg,#120a2e,#2a1060 55%,#4a0f5c)",
@@ -16,26 +16,26 @@
  "meta": {
   "cat": "popculture",
   "needsPhones": false,
-  "refreshed": "2026-12-02",
+  "refreshed": "2026-12-15",
   "evergreen": false,
   "howTo": "Press P for the QR. Polls: read it, about 20 s, Space to reveal. No lyrics on screen, titles only. Fine with hands if phones are slow.",
-  "blurb": "The Hot 100 and the questionable: polls and guess the artist."
+  "blurb": "An all-holiday Hot 100: polls, guess the song, hits and the questionable."
  },
  "slides": [
   {
    "t": "title",
    "e": "🎶",
    "h": "On Repeat",
-   "s": "What’s stuck in everyone’s head",
+   "s": "An all-holiday top 10 · the earliest ever",
    "sec": "Start",
    "m": "Intro",
-   "k": "0",
-   "short": true
+   "short": true,
+   "k": "202612-0"
   },
   {
    "t": "poll",
    "e": "🎄",
-   "q": "How many times have you heard “All I Want for Christmas Is You” this season?",
+   "q": "How many times have you heard Mariah this season?",
    "o": [
     [
      "🫥",
@@ -61,39 +61,39 @@
    "z": "On purpose? Mariah thanks you for your service.",
    "sec": "Warm-up",
    "v": true,
-   "k": "1",
-   "short": true
+   "short": true,
+   "k": "202612-1"
   },
   {
    "t": "poll",
-   "e": "😈",
-   "q": "When is it acceptable to start Christmas music?",
+   "e": "💊",
+   "q": "Best holiday song for a 3 AM med pass?",
    "o": [
     [
-     "🎃",
-     "November 1st"
+     "🎄",
+     "Mariah, obviously"
     ],
     [
-     "🦃",
-     "After Thanksgiving"
-    ],
-    [
-     "📅",
-     "December 1st"
+     "🔔",
+     "Jingle Bell Rock"
     ],
     [
      "🎁",
-     "Christmas Eve only"
+     "Last Christmas"
     ],
     [
-     "😒",
-     "Never. I’m the Grinch."
+     "🌎",
+     "Feliz Navidad"
+    ],
+    [
+     "🤫",
+     "Silence, please"
     ]
    ],
-   "z": "November 1st people: the rest of the room is judging you. Silently. With love.",
+   "z": "Silence people: the IV pumps are already providing the soundtrack.",
    "sec": "Warm-up",
    "v": true,
-   "k": "2"
+   "k": "202612-2"
   },
   {
    "t": "poll",
@@ -114,7 +114,7 @@
     ],
     [
      "🎙️",
-     "True crime podcast"
+     "A podcast"
     ],
     [
      "🤫",
@@ -128,13 +128,13 @@
    "z": "Silence people: respect. Screaming people: also respect.",
    "sec": "Warm-up",
    "v": true,
-   "k": "3",
-   "short": true
+   "short": true,
+   "k": "202612-3"
   },
   {
    "t": "poll",
    "e": "📊",
-   "q": "Your Spotify Wrapped this year is…",
+   "q": "Your year-in-music recap was…",
    "o": [
     [
      "😎",
@@ -150,58 +150,146 @@
     ],
     [
      "😴",
-     "Mostly white noise and sleep sounds"
+     "Mostly sleep sounds"
     ],
     [
-     "🍎",
-     "I use Apple Music"
+     "🤷",
+     "I don’t look at those"
     ]
    ],
-   "z": "One-artist people: Swifties, we see you.",
+   "z": "Sleep-sounds people: that’s not a music taste, that’s a coping strategy. Valid.",
    "sec": "Warm-up",
    "v": true,
-   "k": "4"
+   "k": "202612-4"
   },
   {
    "t": "trivia",
-   "e": "🤠",
-   "q": "Which song just set the all-time record for most weeks at #1?",
+   "e": "🏆",
+   "q": "Guess: How many total weeks has “All I Want for Christmas Is You” spent at #1?",
    "o": [
     [
      "A",
-     "“All I Want for Christmas Is You”"
+     "12"
     ],
     [
      "B",
-     "“Old Town Road”"
+     "18"
     ],
     [
      "C",
-     "“Choosin’ Texas”"
+     "24"
     ],
     [
      "D",
-     "“Despacito”"
+     "30"
     ]
    ],
    "a": 2,
-   "r": "“Choosin’ Texas” by Ella Langley — 30 weeks at #1, a Hot 100 record. Also Billboard’s #1 song of 2026.",
+   "r": "24 weeks, as of the chart dated Dec 19. Mariah’s 19th #1 overall.",
    "sec": "Guess",
-   "k": "5",
-   "short": true
+   "short": true,
+   "k": "202612-5"
   },
   {
    "t": "trivia",
    "e": "🔤",
-   "q": "🎄🎁🙅➡️🫵",
+   "q": "⏮️🎄💔🎁",
    "o": [
     [
      "A",
-     "Last Christmas"
+     "Blue Christmas"
     ],
     [
      "B",
-     "All I Want for Christmas Is You"
+     "Last Christmas"
+    ],
+    [
+     "C",
+     "Underneath the Tree"
+    ],
+    [
+     "D",
+     "Lonely This Christmas"
+    ]
+   ],
+   "a": 1,
+   "r": "Last Christmas — Wham!, up to #2 this week.",
+   "sec": "Emoji Decode",
+   "l": "🔤 Emoji Decode",
+   "big": true,
+   "short": true,
+   "k": "202612-6"
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "q": "🛷🔔🐴",
+   "o": [
+    [
+     "A",
+     "Jingle Bells"
+    ],
+    [
+     "B",
+     "Winter Wonderland"
+    ],
+    [
+     "C",
+     "Sleigh Ride"
+    ],
+    [
+     "D",
+     "Let It Snow"
+    ]
+   ],
+   "a": 2,
+   "r": "Sleigh Ride — The Ronettes, #8 this week.",
+   "sec": "Emoji Decode",
+   "l": "🔤 Emoji Decode",
+   "big": true,
+   "k": "202612-7"
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "q": "🎄🌲🕺",
+   "o": [
+    [
+     "A",
+     "O Christmas Tree"
+    ],
+    [
+     "B",
+     "Jingle Bell Rock"
+    ],
+    [
+     "C",
+     "A Holly Jolly Christmas"
+    ],
+    [
+     "D",
+     "Rockin’ Around the Christmas Tree"
+    ]
+   ],
+   "a": 3,
+   "r": "Rockin’ Around the Christmas Tree — Brenda Lee, #4. She recorded it at 13.",
+   "sec": "Emoji Decode",
+   "l": "🔤 Emoji Decode",
+   "big": true,
+   "k": "202612-8"
+  },
+  {
+   "t": "trivia",
+   "e": "🔤",
+   "q": "🎁🌲⬇️",
+   "o": [
+    [
+     "A",
+     "Underneath the Tree"
+    ],
+    [
+     "B",
+     "Christmas Tree Farm"
     ],
     [
      "C",
@@ -212,137 +300,45 @@
      "Mistletoe"
     ]
    ],
-   "a": 1,
-   "r": "Mariah. She has thawed. She will not be refreezing until January.",
-   "sec": "Emoji Decode",
-   "l": "🔤 Emoji Decode",
-   "big": true,
-   "k": "6",
-   "short": true
-  },
-  {
-   "t": "trivia",
-   "e": "🔤",
-   "q": "🔔🎸🪨",
-   "o": [
-    [
-     "A",
-     "Jingle Bell Rock"
-    ],
-    [
-     "B",
-     "Jingle Bells"
-    ],
-    [
-     "C",
-     "Rockin’ Around the Christmas Tree"
-    ],
-    [
-     "D",
-     "Rock and Roll All Nite"
-    ]
-   ],
    "a": 0,
-   "r": "Jingle Bell Rock — from 1957 and still in the top 5.",
+   "r": "Underneath the Tree — Kelly Clarkson, #7 this week.",
    "sec": "Emoji Decode",
    "l": "🔤 Emoji Decode",
    "big": true,
-   "k": "7"
-  },
-  {
-   "t": "trivia",
-   "e": "🔤",
-   "q": "🕺🫀🎵",
-   "o": [
-    [
-     "A",
-     "Dancing Queen"
-    ],
-    [
-     "B",
-     "Stayin’ Alive"
-    ],
-    [
-     "C",
-     "Beat It"
-    ],
-    [
-     "D",
-     "Heart of Glass"
-    ]
-   ],
-   "a": 1,
-   "r": "Stayin’ Alive — 100–120 compressions a minute. Told you it would come back.",
-   "sec": "Emoji Decode",
-   "l": "🔤 Emoji Decode",
-   "big": true,
-   "k": "8"
-  },
-  {
-   "t": "trivia",
-   "e": "🔤",
-   "q": "🤠❤️⭐",
-   "o": [
-    [
-     "A",
-     "Old Town Road"
-    ],
-    [
-     "B",
-     "Choosin’ Texas"
-    ],
-    [
-     "C",
-     "Texas Hold ’Em"
-    ],
-    [
-     "D",
-     "Fancy Like"
-    ]
-   ],
-   "a": 1,
-   "r": "Choosin’ Texas — 30 weeks at #1. It has chosen all of us.",
-   "sec": "Emoji Decode",
-   "l": "🔤 Emoji Decode",
-   "big": true,
-   "k": "9"
+   "k": "202612-9"
   },
   {
    "t": "list",
    "e": "🏆",
-   "h": "The Hot 100 · Chart dated Dec 5",
+   "h": "The Hot 100 · Chart dated Dec 19",
    "rows": [
     [
-     "<b>“Choosin’ Texas”</b> · Ella Langley",
-     "#1 · week 30",
+     "<b>“All I Want for Christmas Is You”</b> · Mariah Carey",
+     "#1 · 24th week",
      "top1"
     ],
     [
-     "<b>“All I Want for Christmas Is You”</b> · Mariah Carey",
-     "#2 · she has thawed"
+     "<b>“Last Christmas”</b> · Wham!",
+     "#2"
     ],
     [
      "<b>“Jingle Bell Rock”</b> · Bobby Helms",
-     "#4 · from 1957"
+     "#3"
     ],
     [
-     "<b>“Boston”</b> · Stella Lefty",
-     "#6"
+     "<b>“Rockin’ Around the Christmas Tree”</b> · Brenda Lee",
+     "#4"
     ],
     [
-     "<b>“Dracula”</b> · Tame Impala & JENNIE",
-     "#8"
-    ],
-    [
-     "<b>“Stupid Song”</b> · Olivia Rodrigo",
-     "#10"
+     "<b>“It’s the Most Wonderful Time of the Year”</b> · Andy Williams",
+     "#5"
     ]
    ],
-   "z": "6 of the top 10 are Christmas songs. Two came out in the 1950s.",
+   "z": "All 10 of the top 10 are holiday songs — the earliest that’s ever happened.",
    "sec": "Hits",
-   "m": "The Hot 100 · Chart dated Dec 5",
-   "k": "10",
-   "short": true
+   "m": "The Hot 100 · Chart dated Dec 19",
+   "short": true,
+   "k": "202612-10"
   },
   {
    "t": "list",
@@ -350,30 +346,30 @@
    "h": "The Questionable",
    "rows": [
     [
-     "<b>“Choosin’ Texas,” still</b>",
-     "30 weeks. It’s choosing all of us now.",
+     "<b>“Choosin’ Texas”</b> · Ella Langley",
+     "30 weeks at #1, a record. Benched for the holidays.",
      "bad"
     ],
     [
-     "<b>“Housewife”</b> · Tate McRae",
-     "Evicted from the top 10 by Santa",
+     "<b>“Jingle Bell Rock”</b>",
+     "#3. Released 1957. Still rockin’.",
      "bad"
     ],
     [
-     "<b>“Rockin’ Around the Christmas Tree”</b>",
-     "#5. Released 1958. Still rockin’.",
+     "<b>“Santa Tell Me”</b> · Ariana Grande",
+     "#6. The baby of the top 6 — from 2014.",
      "bad"
     ],
     [
-     "<b>The Christmas brigade</b>",
-     "Mariah, Wham!, Brenda Lee, Andy Williams, Ariana…",
+     "<b>“Feliz Navidad”</b> · José Feliciano",
+     "#10. Back for another lap.",
      "bad"
     ]
    ],
-   "z": "Hands up if you’d sing any of these at karaoke. Keep it up if you’re that person.",
+   "z": "Hands up if you’ve sung one of these at a holiday party. Keep it up if there’s video.",
    "sec": "Questionable",
    "m": "The Questionable",
-   "k": "11"
+   "k": "202612-11"
   },
   {
    "t": "score",
@@ -382,39 +378,39 @@
    "s": "Pop culture counts. Yes, really.",
    "sec": "Score",
    "m": "Team standings",
-   "k": "12"
+   "k": "202612-12"
   },
   {
    "t": "poll",
    "e": "🎤",
-   "q": "Which song gets you through a hard shift?",
+   "q": "Which holiday song could you hear one more time without screaming?",
    "o": [
     [
-     "🤠",
-     "“Choosin’ Texas”"
-    ],
-    [
      "🎄",
-     "Mariah. Year-round."
+     "Mariah"
     ],
     [
-     "🧛",
-     "“Dracula”"
+     "🎁",
+     "Last Christmas"
     ],
     [
-     "💔",
-     "“Stupid Song”"
+     "🔔",
+     "Jingle Bell Rock"
     ],
     [
-     "📼",
-     "Something from high school"
+     "🌎",
+     "Feliz Navidad"
+    ],
+    [
+     "🙉",
+     "None. I’m at capacity."
     ]
    ],
    "z": "We’re building a unit playlist. Shout out your real answer.",
    "sec": "Wrap",
    "v": true,
-   "k": "13",
-   "short": true
+   "short": true,
+   "k": "202612-13"
   }
  ]
 }
