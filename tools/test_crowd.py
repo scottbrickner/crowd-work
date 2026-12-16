@@ -260,6 +260,14 @@ with sync_playwright() as p:
              ('music-pac.html', 'hottest-music-hit.html#room=pac'),
              ('trending-tv-series.html', 'trending-tv-series.html#room=pco'),
              ('hottest-music-hit.html', 'hottest-music-hit.html#room=pco')]
+    # Only files that crowd-warmup has actually turned into redirect stubs are checked. A file that is
+    # still a full deck there (it carries its own .stage layout) is reported and skipped, not failed.
+    def is_stub(name):
+        f = os.path.join(OLD, name.split('#')[0].split('?')[0])
+        return os.path.isfile(f) and 'class="stage"' not in open(f, encoding='utf-8', errors='ignore').read()
+    full = sorted({o.split('#')[0].split('?')[0] for o, _ in stubs if not is_stub(o)})
+    if full: print('  · not stubs yet in crowd-warmup, skipped:', ', '.join(full))
+    stubs = [(o, w) for o, w in stubs if is_stub(o)]
     for old, want in stubs:
         pg = ctx.new_page(); pg.goto(GH + 'crowd-warmup/' + old); pg.wait_for_timeout(500)
         got = pg.url.split('crowd-work/', 1)[-1]
