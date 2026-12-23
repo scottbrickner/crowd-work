@@ -199,7 +199,10 @@ button.cb.sel{background:#fff;color:var(--ink);border-color:#fff}
     if(!S.open&&!S.reveal){app.appendChild(el('p','sub','Get ready… answers coming up 👀'));return}
     var box=el('div','opts'),cbox=el('div','conf'),note=el('div','note');
     var opts=S.opts.slice(0,n);
+    /* The vote table only stores choices 0-9, and answer + 2n ("not rated") overflows it for options C and D,
+       so the vote goes in once Sure or Guessing is tapped (answer + n * 0 or 1). */
     function send(){
+      if(cf===2){setv('cw_v_'+code+'_'+S.qkey,idx+n*2);note.textContent='Now tap Sure or Guessing to send it.';return}
       var choice=idx+n*cf;setv('cw_v_'+code+'_'+S.qkey,choice);note.textContent='Sending…';
       rpc('cw_vote',{p_code:code,p_voter:voter,p_qkey:S.qkey,p_choice:choice}).then(function(){
         note.textContent=cf===2?'✅ Got it — now: how sure are you?':(S.hold?'✅ Locked in. We’ll come back to this one.':'✅ Locked in. You can change it until the reveal.');if(navigator.vibrate)navigator.vibrate(15)})

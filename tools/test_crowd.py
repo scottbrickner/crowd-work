@@ -33,6 +33,8 @@ def rpc(route):
     if fn == 'cw_join': return route.fulfill(status=204, body='')
     if fn == 'cw_vote':
         st = DB['state'].get(b['p_code']) or {}
+        if not (0 <= b['p_choice'] <= 9):  # the real cw_votes table has a 0-9 check constraint
+            return route.fulfill(status=400, body=json.dumps({'message': 'violates check constraint "cw_votes_choice_check"'}))
         if not st.get('open') or not (0 <= b['p_choice'] < len(st.get('opts', []))):
             return route.fulfill(status=400, body=json.dumps({'message': 'closed or out of range'}))
         DB['votes'].setdefault(b['p_qkey'], {})[b['p_voter']] = b['p_choice']; return route.fulfill(status=204, body='')
